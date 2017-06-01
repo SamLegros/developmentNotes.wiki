@@ -1,10 +1,8 @@
 ## Say Hello to HTML Elements
 
-opening tag:<br>
-`<h1>`
+Opening tag: `<h1>`.
 
-closing tag:<br>
-`</h1>`
+Closing tag: `</h1>`.
 
 ***
 ## Headline with the h2 Element
@@ -14,3 +12,38 @@ closing tag:<br>
 `h2` are used for sub headings.
 
 There are also `h3`, `h4`, `h5`, `h6` headings.
+
+***
+## Inform with the Paragraph Element
+
+`p` elements are used for normal-sized paragraph text.
+
+`<p>I'm a p tag!</p>`
+
+***
+## Uncomment HTML
+
+You can start a comment with `<!--` and and a comment with `-->`.
+
+***
+## Comment out HTML
+
+No new code.
+
+***
+## Fill in the Blank with Placeholder Text
+
+Use `lorem ipsum Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.' as placeholder text.
+
+***
+## Delete HTML Elements
+
+No new code.
+
+***
+## Change the Color of Text
+
+Set text color to blue: `<h2 style="color: blue">text</h2>`
+
+***
+## 
