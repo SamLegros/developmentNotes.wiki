@@ -1,1 +1,1 @@
-Welcome to the freecodecamp wiki!
+Welcome to my Free Code Notes!
