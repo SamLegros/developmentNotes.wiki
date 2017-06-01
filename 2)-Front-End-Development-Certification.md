@@ -1,0 +1,12 @@
+- HTML5 and CSS
+- Responsive Design with Bootstrap
+- Gear up for Success
+- jQuery
+- Basic Front End Development Projects
+- Basic JavaScript
+- JSON APIs and Ajax
+- Intermediate Front End Development Projects
+- Intermediate Algorithm Scripting
+- Advanced Algorithm Scripting
+- Advanced Front End Development Projects
+- Claim Your Front End Development Certificate
