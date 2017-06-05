@@ -114,9 +114,41 @@ p {
 ```
 
 ***
+## Add Images to your Website
+
+All img elements must have an alt attribute. The text inside an alt attribute is used for screen readers to improve accessibility and is displayed if the image fails to load. In most cases, img elements are self-closing.
+
+`<img src="https://www.example.com/image.jpg" alt="Happy face">`
+
+***
+## Size your Images
+
+```
+<style>
+ .larger-image {
+  width: 500px;
+ }
+</style>
+```
+
+***
+## Add Borders Around your Elements
+
+```
+<style>
+ .thin-red-border {
+  border-color: red;
+  border-width: 5px;
+  border-style: solid;
+ }
+</style>
+```
+
+You can apply multiple classes to an element by separating each class with a space:
+`img class="class1 class2">`
+
+***
 ## 
-
-
 
 
 
