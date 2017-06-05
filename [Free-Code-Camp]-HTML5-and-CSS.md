@@ -49,11 +49,11 @@ Set text color to blue: `<h2 style="color: blue">text</h2>`
 ## Use CSS Selectors to Style Elements
 
 Put the styling at the top of your code:
-    `<style><br>
-     h2 {<br>
-      color: blue;<br>
-    }<br>
-    </style>`
+```<style><br>
+h2 {<br>
+color: blue;<br>
+}<br>
+</style>```
 
 Or use inline style: `<h2 style="color:red">Text Here</h2>`
 
