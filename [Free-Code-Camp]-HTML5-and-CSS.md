@@ -46,4 +46,20 @@ No new code.
 Set text color to blue: `<h2 style="color: blue">text</h2>`
 
 ***
-## 
+## Use CSS Selectors to Style Elements
+
+Put the styling at the top of your code:
+`<style>
+ h2 {
+  color: blue;
+}
+</style`
+
+Or use inline style: `<h2 style="color:red">Text Here</h2>`
+
+***
+#Use a CSS Class to Style an Element
+
+Classes begin with a `.`
+
+``
