@@ -105,4 +105,21 @@ h2 {
 Place the font link above you code: `<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
 
 ***
+## Specify How Fonts Should Degrade
+
+```
+p {
+ font-family: Helvetica, Sans-Serif;
+}
+```
+
+***
 ## 
+
+
+
+
+
+
+
+<a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS">Back to top</a>
