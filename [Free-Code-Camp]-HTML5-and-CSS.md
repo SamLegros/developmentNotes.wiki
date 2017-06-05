@@ -448,4 +448,4 @@ body {
 No new code.
 
 ***
-## <p style="text-align: center"><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS#say-hello-to-html-elements">Back to top</a></p>
+## <a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS#say-hello-to-html-elements">Back to top</a>
