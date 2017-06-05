@@ -261,6 +261,69 @@ Checkboxes are a type of input. Each checkbox should be nested in its own label 
 Set a checkbox or radio button to be checked by default: `input type="radio" name="test-name" checked>`
 
 ***
+## Nest Many Elements within a Single Div Element
+
+The div element is a general purpose container for other elements: `<div></div>`
+
+***
+## Give a Background Color to a Div Element
+
+```
+.green-background {
+ background-color: green;
+}
+```
+
+***
+## Set the ID of an Element
+
+`<h2 id="example">Text</h2>`
+
+***
+## Use an ID Attribute to Style an Element
+
+```
+#sampleId {
+ background-color: green;
+}
+```
+
+Note that in your style element, you reference classes with ., and you reference ids with #.
+
+***
+## Adjusting the Padding of an Element
+
+An element's padding controls the amount of space between the element and its border (think inside the element).
+
+```
+.box {
+ padding: 20px;
+}
+```
+
+***
+## Adjust the Margin of an Element
+
+An element's margin controls the amount of space between an element's border and surrounding elements (think outside the element).
+
+```
+.box {
+ margin: 20px;
+}
+```
+
+***
+# Add Negative Margin to an Element
+
+If you set an element's margin to a negative value, the element will grow larger.
+
+```
+.box {
+ margin: -20px;
+}
+```
+
+***
 ## 
 
 
