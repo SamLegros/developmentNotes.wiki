@@ -180,10 +180,44 @@ a elements are known as anchors.
 ```
 
 ***
+## Nest an Anchor Element within a Paragraph
+
+Nesting just means putting one element inside of another element.
+
+***
+## Make Dead Links using the Hash Symbol
+
+Replace the value of your a element's href with the attribute #, also known as the hash symbol, to turn it into a dead link: `<a href="#">`.
+
+***
+## Turn an Image into a Link
+
+Place the image element within the anchor element: `<a href="#"><img src="www.example.com/you-image.jpg" alt="Smiley face"></a>`
+
+***
+## Created a Bulleted Unordered List
+
+```
+<ul>
+ <li>Milk</li>
+ <li>Cheese</li>
+</ul>
+```
+
+***
+## Create an Ordered List
+
+Also known as a numbered-style list.
+
+```
+<ol>
+ <li>Red</li>
+ <li>Green</li>
+</ol>
+```
+
+***
 ## 
-
-
-
 
 
 
