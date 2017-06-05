@@ -217,7 +217,53 @@ Also known as a numbered-style list.
 ```
 
 ***
+## Create a Text Field
+
+Input elements are self closing: `<input type="text>"`
+
+***
+## Add Placeholder Text to a Text Field
+
+Your placeholder text is what appears in your text input before your user has input anything: `<input type="text" placeholder="Sample text">`
+
+***
+## Create a Form Element
+
+`<form action="/url-to-submit-data><form>`
+
+***
+## Add a Submit Button to a Form
+
+`<button type="submit">Submit Button</button>`
+
+***
+## Use HTML5 to Require a Field
+
+Note: This field doesn't work in Safari: `<input type="text" required>`
+
+***
+## Create a Set of Radio Buttons
+
+Radio buttons are a type of input. Each radio button should be nested in its own label element. All related radio buttons should have the same name attribute.
+
+`<label><input type="radio" name="Sample Name">Text</label>`
+
+***
+## Create a Set of Checkboxes
+
+Checkboxes are a type of input. Each checkbox should be nested in its own label element. All related checkboxes should have the same name attribute.
+
+`<label><input type="checkbox" name="Sample Name">Text</label>`
+
+***
+## Check Radio Buttons and Checkboxes by Default
+
+Set a checkbox or radio button to be checked by default: `input type="radio" name="test-name" checked>`
+
+***
 ## 
+
+
 
 
 
