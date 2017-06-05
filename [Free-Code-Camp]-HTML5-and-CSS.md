@@ -50,10 +50,10 @@ Set text color to blue: `<h2 style="color: blue">text</h2>`
 
 Put the styling at the top of your code:
 ```
-<style><br>
-h2 {<br>
-color: blue;<br>
-}<br>
+<style>
+ h2 {
+  color: blue;
+ }
 </style>
 ```
 
