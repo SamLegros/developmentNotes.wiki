@@ -324,10 +324,128 @@ If you set an element's margin to a negative value, the element will grow larger
 ```
 
 ***
-## 
+## Add Different Padding to Each Side of an Element
 
+CSS allows you to control the padding of an element on all four sides with padding-top, padding-right, padding-bottom, and padding-left.
 
+```
+.box {
+ padding-top: 10px;
+ padding-right: 20px;
+ padding-bottom: 10px;
+ padding-left: 20px;
+}
+```
 
+***
+## Add Different Margins to Each Side of an Element
 
+CSS allows you to control the margin of an element on all four sides with margin-top, margin-right, margin-bottom, and margin-left.
 
-<a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS#say-hello-to-html-elements">Back to top</a>
+```
+.box {
+ margin-top: 10px;
+ margin-right: 20px;
+ margin-bottom: 10px;
+ margin-left: 20px;
+}
+```
+
+***
+## Use Clockwise Notation to Specify the Padding of an Element
+
+These four values work like a clock: top, right, bottom, left: `padding: 10px 20px 10px 20px;`
+
+***
+## Use Clockwise Notation to Specify the Margin of an Element
+
+These four values work like a clock: top, right, bottom, left: `margin: 10px 20px 10px 20px;`
+
+***
+## Style the HTML Body Element
+
+Every HTML page has a body element.
+
+```
+body {
+ background-color: black;
+}
+```
+
+***
+## Inherit Styles from the Body Element
+
+You can style your body element just like any other HTML element.
+
+```
+body {
+ background-color: black;
+ color: green;
+ font-family: Monospace;
+}
+```
+
+***
+## Prioritize One Style Over Another
+
+No new code.
+
+***
+## Override Styles in Subsequent CSS
+
+Element classes will override the body element's CSS.
+
+***
+## Override Class Declarations by Styling ID Attributes
+
+Browsers read CSS from top to bottom. That means in the event of a conflict, the browser will use whichever CSS declaration comes last. ids will always override classes.
+
+***
+## Override Class Declarations with Inline Styles
+
+Inline styles will override both classes and ids.
+
+***
+## Override All Other Styles by using Important
+
+`<h2 style="color: red !important>Text</h2>"`
+
+***
+## Use Hex Code for Specific Colors
+
+Hexadecimals are base 16 numbers, using symbols 0-9 to represent values 0-9, and uses A, B, C, D, E, F to represent values 10-15.
+
+***
+## Use Hex Code to Mix Colors
+
+Hex codes use 6 hexadecimal digits to represent colors, 2 for red (R), green (G), and blue (B). 0 represents the complete absence of color, and F represents the maximum possible brightness.
+
+```
+body {
+ background-color: #FF0000;
+}
+```
+
+***
+## Use Abbreviated Hex Code
+
+#FF0000 can be compressed to F00, one digit for each R, G, and B.
+
+***
+## Use RGB values to Color Elements
+
+With RGB, you specify the brightness of each color with a number between 0 and 255.
+
+```
+body {
+ background-color: rgb(0, 0, 0);
+}
+```
+
+***
+## Use RGB to Mix Colors
+
+No new code.
+
+***
+## <a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS#say-hello-to-html-elements">Back to top</a>
