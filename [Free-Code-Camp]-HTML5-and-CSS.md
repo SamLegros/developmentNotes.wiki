@@ -60,7 +60,7 @@ Put the styling at the top of your code:
 Or use inline style: `<h2 style="color:red">Text</h2>`
 
 ***
-#Use a CSS Class to Style an Element
+## Use a CSS Class to Style an Element
 
 Classes begin with a `.`
 
@@ -75,12 +75,12 @@ Classes begin with a `.`
 Or use inline style: `<h2 style="blue-text">Text </h2>`
 
 ***
-#Style Multiple Elements with a CSS Class
+## Style Multiple Elements with a CSS Class
 
 No new code.
 
 ***
-#Change the Font Size of an Element
+## Change the Font Size of an Element
 
 ```
 h1 {
@@ -89,4 +89,20 @@ h1 {
 ```
 
 ***
-#
+## Set the Font Family of an Element
+
+```
+h2 {
+ font-family: Sans-serif;
+}
+```
+
+***
+## Import a Google Font
+
+<a href="https://fonts.google.com" target="_blank">Google Fonts</a>
+
+Place the font link above you code: `<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+
+***
+## 
