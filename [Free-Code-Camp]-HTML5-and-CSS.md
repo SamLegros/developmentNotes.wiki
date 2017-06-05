@@ -33,7 +33,7 @@ No new code.
 ***
 ## Fill in the Blank with Placeholder Text
 
-Use `lorem ipsum Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.' as placeholder text.
+Use 'lorem ipsum Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.' as placeholder text.
 
 ***
 ## Delete HTML Elements
@@ -57,11 +57,36 @@ Put the styling at the top of your code:
 </style>
 ```
 
-Or use inline style: `<h2 style="color:red">Text Here</h2>`
+Or use inline style: `<h2 style="color:red">Text</h2>`
 
 ***
 #Use a CSS Class to Style an Element
 
 Classes begin with a `.`
 
-``
+```
+<style>
+ .blue-text {
+  color: blue;
+ }
+</style>
+```
+
+Or use inline style: `<h2 style="blue-text">Text </h2>`
+
+***
+#Style Multiple Elements with a CSS Class
+
+No new code.
+
+***
+#Change the Font Size of an Element
+
+```
+h1 {
+ font-size: 30px;
+}
+```
+
+***
+#
