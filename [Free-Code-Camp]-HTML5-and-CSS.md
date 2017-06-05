@@ -148,7 +148,40 @@ You can apply multiple classes to an element by separating each class with a spa
 `img class="class1 class2">`
 
 ***
+## Add Rounded Corners with a Border Radius
+
+```
+.rounded-border {
+ border-radius: 10px;
+}
+```
+
+***
+## Make Circular Images with a Border Radius
+
+```
+.circular-image {
+ border-radius: 50%;
+}
+```
+
+***
+## Link to External Pages with Anchor Elements
+
+a elements are known as anchors.
+
+```
+<p> Some text
+ <a href="www.example.com">
+  with a link in it
+ </a>
+ for you to click.
+</p>
+```
+
+***
 ## 
+
 
 
 
