@@ -108,4 +108,101 @@ The *= operation multiplies a variable by a number: `myVar *= 5` is equivalent o
 The /= operation divides a variable by another number: `myVar /= 5;` is equivalent of `myVar = myVar / 5;`
 
 ***
+## Convert Celsius to Fahrenheit
+
+The algorithm to convert Celsius to Fahrenheit is the temperature in Celsius time 9/5, plus 32.
+
+```
+function convertToF(celsius) {
+ var fahrenheit;
+ fahrenheit = (celsius * (9/5) + 32);
+ return fahrenheit;
+}
+```
+
+***
+## Declare String Variables
+
+`var myString = "Some text";`
+
+***
+## Escaping Literal Quotes in Strings
+
+If you need literal quotes inside a string (" or '), place a backslash (\) in front of the quote: `var myString = "Some \"Quoted\" text";`
+
+***
+## Quoting Strings with Single Quotes
+
+String values in JavaScript can be written with single or double quotes, as long as the start and end match. If you use one type, you don't need to escape the other: `var myString = 'Some "Quoted" text`
+
+***
+## Escape Sequences in Strings
+
+\' single quote, \" double quote, \\ backslash, \n newline, \r carriage return, \t tab, \b backspace, \f form feed.
+
+***
+## Concatenating Strings with Plus Operator
+
+Use the + operator to build new strings out of other strings by concatenating them together: `"My name is Sam," + " I concatenate."`
+
+Watch our for spaces. Concatenation does not add spaces between concatenated strings, so you need to add them yourself.
+
+***
+## Concatenating Strings with the Plus Equals Operator
+
+Use the += operation to concatenate a string onto the end of an existing string variable.
+
+```
+var myStr = "This is the first sentence. ";
+myStr += "This is the second sentence.";
+```
+
+***
+## Constructing Strings with Variables
+
+```
+var myName = "Sam";
+var myStr = "My name is " + myName + " and I am cool.";
+```
+
+***
+## Appending Variables to Strings
+
+We can append variables to a string using the += operator.
+
+```
+var someAdjective = "awesome!";
+var myStr = "Learning to code is ";
+myStr += someAdjective;
+```
+
+***
+## Find the length of a String
+
+Use .length after the string variable or string literal: `some text.length; // 9`
+
+***
+## Use Bracket Notation to Find the First Character in a String
+
+Bracket notation is a way to get a character at a specific index within a string. They are zero-based indexing, meaning they start at 0.
+
+```
+var myName = "Sam";
+myName[0]; // is "S"
+```
+
+***
+## Understand String Immutability
+
+In JavaScript, String values are immutable, which means they cannot be altered once created.
+
+```
+var myStr = "Bob";
+myStr[0] = "J"; // This action cannot be done
+
+var myStr = "Bob";
+myStr = "Job"; // This can, because we're assigning a new string to the same value
+```
+
+***
 ## 
