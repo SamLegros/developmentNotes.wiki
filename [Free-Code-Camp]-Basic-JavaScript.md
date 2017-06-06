@@ -415,6 +415,7 @@ ourSum = addNums(5, 12); // Will call addNums function, which returns a value of
 In Computer Science a queue is an abstract Data Structure where items are kept in order. This function add the number to the end of the array, then remove the first element.
 ```
 function nextInLine(arr, item) {
- 
+ arr.push(item);
+ return arr.shift();
 }
 ```
