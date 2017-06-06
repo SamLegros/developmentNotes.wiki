@@ -385,4 +385,36 @@ function myFunction() {
 ```
 
 ***
-## 
+## Return a Value from a Function with Return
+
+We can pass values into a function with arguments. You can use a return statement to send a value back out of a function.
+
+```
+function plusThree(num) {
+ return num + 3;
+}
+var answer = plusThree(5); // 8
+```
+
+***
+## Assignment with a Returned Value
+
+We can take the return value of a function and assign it to a variable.
+
+```
+function addNums(num1, num2) {
+ var addedNums = num1 + num 2;
+ return addedNums;
+}
+ourSum = addNums(5, 12); // Will call addNums function, which returns a value of 17 and assigns it to ourSum variable
+```
+
+***
+## Stand in Line
+
+In Computer Science a queue is an abstract Data Structure where items are kept in order. This function add the number to the end of the array, then remove the first element.
+```
+function nextInLine(arr, item) {
+ 
+}
+```
