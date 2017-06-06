@@ -94,4 +94,112 @@ Link to [Font Awesome Icon Directory](http://fontawesome.io/icons/)
 No new code.
 
 ***
-## 
+## Responsively Style Radio Buttons
+
+```
+<div class="row">
+ <div class="col-md-6">
+  <label><input type="radio" name="Name">Button1</label>
+ </div>
+ <div class="col-md-6">
+  <label><input type="radio" name="Name">Button2</label>
+ </div>
+</div>
+```
+
+***
+## Responsively Style Checkboxes
+
+```
+<div class="row">
+ <div class="col-md-6">
+  <label><input type="checkbox" name="Name">Check1</label>
+ </div>
+ <div class="col-md-6">
+  <label><input type="checkbox" name="Name">Check2</label>
+ </div>
+</div>
+```
+
+***
+## Style Text Inputs as Form Controls
+
+Using form-control automatically formats form to Bootstrap's responsive design: `<input type="text" class="form-control" placeholder="Sample Text" required>`
+
+***
+## Line up Form Elements Responsively with Bootstrap
+
+No new code.
+
+***
+## Create a Bootstrap Headline
+
+`<h3 class="text-primary text-center">Some Text</h3>`
+
+***
+## House our page within a Bootstrap Container Fluid Div
+
+```
+<div class="container-fluid">
+</div>
+```
+
+***
+## Create a Bootstrap Row
+
+No new code.
+
+***
+## Split your Bootstrap Row
+
+No new code.
+
+***
+## Create Bootstrap Wells
+
+Bootstrap has a class called well that can create a visual sense of depth for your columns.
+
+```
+<div class="well">
+</div>
+```
+
+***
+## Add Elements within your Bootstrap Wells
+
+No new code.
+
+***
+## Apply the Default Bootstrap Button Style
+
+`<button class="btn btn-default">Button</button>`
+
+***
+## Create a Class to Target with jQuery Selectors
+
+`<button class="btn btn-default target">Button</button>`
+
+***
+## Add ID Attributes to Bootstrap Elements
+
+`<div class="well" id="left-well"></div>`
+
+***
+## Label Bootstrap Wells
+
+No new code.
+
+***
+## Give Each Element a Unique ID
+
+`<button class="btn btn-default target1">Button</button>`
+
+***
+## Label Bootstrap Buttons
+
+No new code.
+
+***
+## Use Comments to Clarify Code
+
+No new code.
