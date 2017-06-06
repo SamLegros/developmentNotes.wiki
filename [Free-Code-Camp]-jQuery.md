@@ -65,4 +65,44 @@ Using the .html() functions allows you to add HTML tags and text within an eleme
 Alternatively, jQuery also has a .text() function that only alters text without adding tags.
 
 ***
-## 
+## Remove an Element Using jQuery
+
+Using the .remove() function will remove an HTML element entirely: `$("#target").remove();`
+
+***
+## Use appendTo to Move Elements with jQuery
+
+Using the appendTo() function allows you to select HTML elements and append them to another element: `$("#target1").appendTo("#right-well");`
+
+***
+## Clone an Element Using jQuery
+
+Using the .clone() function makes a copy of an element. You can also string together multiple functions, this is called function chaining: `$("#target2").clone().appendTo("left-well");`
+
+***
+## Target the Parent of an Element Using jQuery
+
+Every HTML element has a parent element from which it inherits properties. jQuery has the parent() function that allows you to access the parent of whichever element you've selected: `$("#left-well").parent().css("background-color", "blue");`
+
+***
+## Target the Children of an Element Using jQuery
+
+Many HTML elements have children which inherit their properties from their parent HTML elements. jQuery has the children() function that allows you to access the children of whichever element you've selected: `$("#left-well").children().css("color", "blue");`
+
+***
+## Target a Specific Child of an Element Using jQuery
+
+Using the target:nth-child(n) allows you to select the nth elements with the target class or element type: `$(".target:nth-child(3)").addClass("animated bounce");`
+
+***
+## Target Even Numbered Elements Using jQuery
+
+Note that jQuery is zero-indexed, meaning that odd selects the second element, fourth, and so on: `$(".target:odd").addClass("animated shake");`
+
+***
+## Use jQuery to Modify the Entire Page
+
+jQuery can target the body element: `$("body").addClass("animated fadeOut");`
+
+***
+## Back to top
