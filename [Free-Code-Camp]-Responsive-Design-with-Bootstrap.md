@@ -58,4 +58,40 @@ Use the col-md-*, md means medium, and * is a number specifying how many columns
 Link to [Bootstrap Grid System](https://v4-alpha.getbootstrap.com/layout/grid/)
 
 ***
+## Ditch Custom CSS for Bootstrap
+
+No new code.
+
+***
+## Use Spans for Inline Elements
+
+By using the span element, you can put several elements together, and even style different parts of the same element differently: `<p>Top 3 things I <span class="text-danger">Like.</span></p>`
+
+***
+## Create a Custom Heading
+
+```
+<div class="row">
+ <div class="col-xs-8">
+ </div>
+ <div class="col-xs-4">
+ </div>
+</div>
+```
+
+***
+## Add Font Awesome Icons to our Buttons
+
+Add the stylesheet to the top of your HTML: `<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"/>`
+
+`<i class="fa fa-info-circle"></i>`
+
+Link to [Font Awesome Icon Directory](http://fontawesome.io/icons/)
+
+***
+## Add Font Awesome Icons to all of our Buttons
+
+No new code.
+
+***
 ## 
