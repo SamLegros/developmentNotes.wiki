@@ -105,4 +105,4 @@ Note that jQuery is zero-indexed, meaning that odd selects the second element, f
 jQuery can target the body element: `$("body").addClass("animated fadeOut");`
 
 ***
-## Back to top
+## [Back to top](https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-jQuery#learn-how-to-script-tags-and-document-ready-work)
