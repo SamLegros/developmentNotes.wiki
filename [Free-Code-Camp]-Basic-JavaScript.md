@@ -205,4 +205,184 @@ myStr = "Job"; // This can, because we're assigning a new string to the same val
 ```
 
 ***
+## Use Bracket Notation to Find the Nth Character in a String
+
+Remember that computers start counting at 0, so the first character is actually the zeroth character.
+
+```
+var myName = "Sam";
+myName[2]; // is "m"
+```
+
+***
+## Use Bracket Notation to Find the Last Character in a String
+
+To get the last letter of a string, you can subtract one from the string's length: `myStr[myStr.length-1]`
+
+***
+## Use Bracket Notation to Find the NthtoLast Character in a String
+
+This will provide you with the 3rd to last letter, for example: `myStr[myStr.length-3]`
+
+***
+## Word Blanks
+
+```
+function wordBlanks(myNoun, myAdjective, myVerb, myAdverb) {
+ var result = "The " + myAdjective + " and " + myNoun + " and " + myVerb + " and " + myAdverb + ".";
+ return result
+}
+wordBlanks("dog", "big", "ran", "quickly");
+```
+
+***
+## Store Multiple Values in one Variable using JavaScript Arrays
+
+`var sandwich = ["peanut butter", "jelly", "bread"];`
+
+***
+## Nest one Array within Another Array
+
+A multi-dimensional Array: `var myArray = [["Bulls", 23], ["White Sox", 45]];`
+
+***
+## Access Array Data with Indexes
+
+Same as access characters in a string, they are zero-based indexing.
+
+```
+var array = [1,2,3];
+array[0]; // Equals 1
+var data = array[2]; // Equals 2
+```
+
+***
+## Modify Array Data With Indexes
+
+Unlike strings, the entries of arrays are mutable and can ben changed.
+
+```
+var ourArray = [3,2,1];
+ourArray[0] = 1; //Equals [1,2,1]
+```
+
+***
+## Access MultiDimensional Arrays with Indexes
+
+They are array of arrays.
+
+```
+var arr = [
+ [1,2,3],
+ [4,5,6],
+ [7,8,9],
+ [[10,11,12], 13, 14],
+];
+arr[3]; // Equals [[10,11,12], 13, 14]
+arr[3][0]; // Equals [10,11,12]
+arr[3][0][1]; // Equals 11
+```
+
+***
+## Manipulate Arrays with push
+
+Use the .push() function to append data to the end of an array.
+
+```
+var arr = [1,2,3];
+arr.push(4); // arr is now [1,2,3,4]
+```
+
+***
+## Manipulate Arrays with pop
+
+Use the .pop to change the data in an array, it's used to "pop" a value of the end of an array. Any type of entry can be "popped" of an array - numbers, strings, even nested arrays: `var oneDown = [1,4,6].pop() // The variable oneDown now holds the value 6, and the array becomes [1,4]`
+
+***
+## Manipulate Arrays with shift
+
+Use the .shift() function to remove the first element, as .pop() removed the last element in an array.
+
+```
+var ourArray = ["Sam", "J", ["dog"]];
+removedfromOurArray = ourArray.shift(); // removedfromOurArray is now "Sam", and ourArray is now ["J", ["dog"]]
+```
+
+***
+## Manipulate Arrays with unshift
+
+Use .unshift() to add elements to the beginning of an array.
+
+```
+var ourArray = ["Some", "Sample", "Text"];
+ourArray.Shift(); // ourArray now equals ["Sample", "Text"]
+ourArray.unshift("Cool"); // ourArray now equals ["Cool", "Sample", "Text"]
+```
+
+***
+## Shopping List
+
+Example: `var shoppingList = [["Milk",1], ["Eggs",12], ["Bread",2]];`
+
+***
+## Write Reusable JavaScript with Functions
+
+We can divide our code into reusable functions.
+
+```
+function functionName() {
+ console.log("Hello world"); // This function will print out the message "Hello world" on the dev console
+}
+```
+
+You can call or invoke this function by using its name followed by parenthesis, like this: `functionName();`
+
+***
+## Passing Values to Functions with Arguments
+
+Parameters are variables that act as placeholders for the values that are to be input into a function when it's called.
+
+```
+function functionName(param1, param2) {
+ console.log(param1, param2);
+}
+```
+
+***
+## Global Scope and Functions
+
+In JavaScript, the scope refers to the visibility of variables. Variables which are defined outside of a function block have Global scope. This means they can be used everywhere in your JavaScript code. If you declare a variable without the var before, this creates a global variable with unintended consequences, avoid this.
+
+```
+var myGlobal = 12; // Example of a global scope
+
+function myFunction(para1) {
+}
+```
+
+***
+## Local Scope and Functions
+
+Variables that are declared within a function, as well as the function parameters have Local scope. That means, they are only visible within that function.
+
+```
+function myTest() {
+ var myVar = "Local variable"; // Example of a local variable, calling this outside the function will produce "undefined"
+}
+```
+
+***
+## Global vs Local Scope in Functions
+
+You can have both local and global variables with the same name. However the local variable takes precedence over the global variable.
+
+```
+var someVar = "Hat";
+function myFunction() {
+ var someVar = "Head";
+ return someVar; // This will return "Head", as it is the local variable in this function
+}
+```
+
+***
 ## 
