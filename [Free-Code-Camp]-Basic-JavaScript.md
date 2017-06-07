@@ -419,3 +419,230 @@ function nextInLine(arr, item) {
  return arr.shift();
 }
 ```
+
+***
+## Understanding Boolean Values
+
+Booleans may only be one of two values, true (on) or false (off). Booleans are never written with quotes: `return true;`
+
+***
+## Use Conditional Logic with If Statements
+
+If statements are known as Boolean conditions because they may only be true or false.
+
+```
+function test(myCondition) {
+ if (myCondition) {
+  return "It was true";
+ }
+ return "It was false";
+}
+test(true); // Returns "It was true"
+test(false); // Returns "It was false"
+```
+
+***
+## Comparison with the Equality Operator
+
+The equality operator is ==. It is different from =, as this one assigns the value at the right of the operator to a variable to the left.
+
+```
+function equalityTest(myVal) {
+ if (myVal == 10) {
+ return "Equal";
+ }
+ return "Not equal";
+}
+```
+
+***
+## Comparison with the Strict Equality Operator
+
+Strict equality === tests both the data type and the value of the compared elements.
+
+```
+3 === 3 // True, both are numbers
+3 === "3" // False, one is a number and one is a string
+```
+
+***
+## Comparison with the Inequality Operator
+
+This is the opposite of the equality operator. It means "not equal" and returns false where equality would return true, and vice versa.
+
+```
+1 != 2 // true
+1 != "1" // false
+1 != '1' // false
+1 != true // false
+0 != false // false
+```
+
+***
+## Comparison with the Strict Inequality Operator
+
+This operator !== is means "strictly not equal" and returns false where strict equality would return true, and vice versa.
+
+```
+3 !== 3 // false
+3 !== '3' // true
+4 !== 3 // true
+```
+
+***
+## Comparison with the Greater Than Operator
+
+If the number to the left is greater than the number to the right with >, it returns true.
+
+```
+5 > 3 // true
+7 > '3' // true
+2 > 3 // false
+'1' > 9 // false
+```
+
+***
+## Comparison with the Greater Than or Equal To Operator
+
+If the number to the left is greater than or equal to the number on the right, it returns true.
+
+```
+6 >= 6 // true
+7 >= '3' // true
+2 <= 9 // false
+'7' >= 9 // false
+```
+
+***
+## Comparison with the Less Than Operator
+
+If the number to the left is less than the number to the right, it returns true.
+
+```
+2 < 5 // true
+'3' > 7 // true
+5 < 5 // false
+3 < 2 // false
+'8' < 4 // false
+```
+
+***
+## Comparison with the Less Than Or Equal To Operator
+
+If the number to the left is less than or equal to the number to the right, it returns true.
+
+```
+4 <= 5 // true
+'7' <= 7 // true
+5 <= 5 // true
+3 <= 2 // false
+'8' <= 4 // false
+```
+
+***
+## Comparisons with the Logical And Operator
+
+The && operator returns true if and only if the operands to the left and right of it are true. The if statement below will return "Yes" only for numbers 6, 7, 8, and 9.
+
+```
+if (num > 5 && num < 10) {
+ return "Yes";
+}
+return "No";
+```
+
+***
+## Comparisons with the Logical Or Operator
+
+The || operator returns true if either of the operands is true. The if statement below will return "Yes" for numbers 5, 6, 7, 8, 9, and 10.
+
+```
+if (num > 10 || num < 5) {
+ return "No";
+}
+return "Yes";
+```
+
+***
+## Introducing Else Statements
+
+This alternative statement will run if the condition is not met for the if statement.
+
+```
+if (num > 10) {
+ return "Bigger than 10";
+} else {
+ return "10 or less";
+}
+```
+
+***
+## Introducing Else If Statements
+
+You can chain if statements together with else if statements.
+
+```
+if (num > 15) {
+ return "Bigger than 15";
+} else if (num < 5) {
+ return "Smaller than 5";
+} else {
+ return "Between 5 and 15";
+}
+```
+
+***
+## Logical Order in If Else Statements
+
+The loop is executed from top to bottom so you will want to be careful of what statement comes first.
+
+```
+function foo(x) {
+ if (x < 1) {
+ return "Less than one";
+ } else if (x < 2) {
+ return "Less than two";
+ } else {
+  return "Greater than or equal to 2";
+ }
+}
+function bar(x) {
+ if (x < 2) {
+  return "Less than two";
+ } else if (x < 1) {
+  return "Less than one";
+ } else {
+  return "Greater than or equal to 2";
+ }
+}
+foo(0) // "Less than one"
+bar(0) // "Less than two"
+```
+
+***
+## Chaining If Else Statements
+
+No new code.
+
+***
+## Golf Code
+
+```
+function golfScore(par, strokes) {
+ if (strokes == 1 ) {
+  return "Hole-in-one!";
+ } else if (strokes <= par-2) {
+  return "Eagle";
+ } else if (strokes == par-1) {
+  return "Birdie";
+ } else if (strokes == par) {
+  return "Par";
+ } else if (strokes == par+1) {
+  return "Bogey";
+ } else if (strokes == par+2) {
+  return "Double Bogey";
+ } else {
+  return "Go Home!"
+ }
+}
+```
