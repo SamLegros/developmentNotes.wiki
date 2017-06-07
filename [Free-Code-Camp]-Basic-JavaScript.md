@@ -646,3 +646,342 @@ function golfScore(par, strokes) {
  }
 }
 ```
+
+***
+## Selecting from many options with Switch Statements
+
+A switch statement tests a value and can have many case statements which defines various possible values.
+
+```
+switch (val) {
+ case 1:
+  return "alpha";
+  break;
+ case 2:
+  return "beta";
+  break;
+ case 3:
+  return "gamma";
+  break;
+}
+```
+
+***
+## Adding a default option in Switch statements
+
+You can add the default statement which will be executed if no matching case statements are found.
+
+```
+switch (val) {
+ case 1:
+  return "alpha";
+  break;
+ case 2:
+  return "beta";
+  break;
+ case 3:
+  return "gamma";
+  break;
+ default:
+  return "default";
+}
+```
+
+***
+## Multiple Identical Options in Switch Statements
+
+If the break statement is omitted from a switch statement's case, the follow case will be executed.
+
+```
+switch(val) {
+ case 1:
+ case 2:
+ case 3:
+  result = "1, 2, or 3";
+  break;
+ case 4:
+  result = "4 alone";
+}
+```
+
+***
+## Replacing If Else Chains with Switch
+
+```
+if (val === 1) {
+ answer = "a";
+} else if (val === 2) {
+ answer = "b";
+} else {
+ answer = "c";
+}
+// Can be replaced with:
+switch (val) {
+ case 1:
+  answer = "a";
+  break;
+ case 2:
+  answer = "b";
+  break;
+ default:
+  answer = "c";
+}
+```
+
+***
+## Returning Boolean Values from Functions
+
+Since === returns true or false, we can return the result of the comparison.
+
+```
+function isEqual(a, b) P
+ if (a == b) {
+  return true;
+ } else {
+  return false;
+ }
+}
+// Can be replaced with:
+function isEqual(a, b) {
+ return a === b;
+}
+```
+
+***
+## Return Early Pattern for Functions
+
+When a return statement is reached, the execution of the current function stops and control returns to the calling location.
+
+```
+function myFun() {
+ console.log("Hello");
+ return "World";
+ console.log("Bye");
+}
+myFun(); // This outputs "Hello" to the console, returns "World", but "Bye" is never output
+```
+
+***
+## Counting Cards
+
+```
+var count = 0;
+function cc(card) {
+ if (card >= 2 && card <= 6) {
+  count++;
+  if (count >= 1) {
+   return count + " Bet";
+  } else {
+   return count + " Hold";
+  }
+ } else if (card == 10 || card == 'J' || card == 'Q' || card = 'K' || card == 'A') {
+  count--;
+  if (count >= 1) {
+   return count + " Bet";
+  } else {
+   return count + " Hold";
+  }
+ } else {
+  if (count >= 1) {
+   return count + " Bet";
+  } else {
+   return count + " Hold";
+  }
+ }
+ return "Change Me";
+}
+cc(2); cc(3); cc(7); cc('K'); cc('A');
+```
+
+***
+## Build JavaScript Objects
+
+Objects are similar to arrays, except that instead of using indexes to access and modify their data, you access the data in objects through properties.
+
+```
+var dog = {
+ "name": "Murphy",
+ "legs": 4,
+ "tails": 1,
+ "enemies": ["Water", "Dogs"]
+};
+```
+
+***
+## Accessing Objects Properties with the Dot Operator
+
+There are 2 ways to access the properties of an object: The dot operator . and bracket notation [], similar to an array. The dot . operator is what you use when you know the name of the property you're trying to access ahead of time.
+
+```
+var myObj = {
+ prop1: "val1",
+ prop2: "val2"
+};
+var prop1val = myObj.prop1; // val1
+var prop2val = myObj.prop2; // val2
+```
+
+***
+## Accessing Objects Properties with Bracket Notation
+
+If the property of the object you are trying to access has a space in it, you will need to use bracket notation.
+
+```
+var myObj = {
+ "Space Name": "Kirk",
+ "More Space": "Spock"
+};
+myObj["Space Name"]; // Kirk
+myObj["More Space"]; // Spock
+```
+
+***
+## Accessing Objects Properties with Variables
+
+```
+var someProp = "propName";
+var myObj = {
+ propName: "Some Value"
+};
+myObj[someProp]; // "Some Value"
+```
+
+***
+## Updating Object Properties
+
+```
+var myDog = {
+ "name": "Camper"
+};
+ourDog.name = "Happy Camper"; // or
+ourDog.["name"] = "Happy Camper";
+```
+
+***
+## Add New Properties to a JavaScript Object
+
+```
+var myDog = {
+ "name": "Camper"
+};
+myDog.bark = "Bow wow"; // or
+myDog.["bark"] = "Bow wow";
+```
+
+***
+## Delete Properties from a JavaScript Object
+
+```
+var myDog = {
+ "name": "Camper",
+ "bark": "Bow wow"
+};
+delete myDog.bark; // or
+delete myDog["bark"];
+```
+
+***
+## Using Objects for Lookups
+
+```
+var alpha = {
+ 1: "Z",
+ 2: "Y",
+ 3: "X",
+};
+alpha[1]; // "Z"
+var value = 2;
+alpha[value]; // "Y"
+```
+
+***
+## Testing Objects for Properties
+
+We can use the .hasOwnProperty(propName) method of objects to determine if that object has the given property name. This returns true or false.
+
+```
+var myObj = {
+ top: "hat",
+ bottom: "pants"
+};
+myObj.hasOwnProperty("top"); // true
+myObj.hasOwnProperty("middle"); // false
+```
+
+***
+## Manipulating Complex Objects
+
+JavaScript Object Notation or JSON is a related data interchange format used to store data. Objects hold data in a property array, which has a key-value format. Every object needs a comma after it, unless it's the last object in the array.
+
+```
+ var myMusic = [{
+ "artist": "Billy Joel",
+ "title": "Piano Man",
+ "release_year": 1973,
+ "formats": [
+  "CS",
+  "8T",
+  "LP"],
+ "gold": true
+},
+ {
+  "artist": "Billy Joel",
+  "title": "Piano Man",
+  "release_year": 1973,
+  "formats": [
+   "CS",
+   "8T",
+   "LP"],
+  "gold": true
+ }
+];
+```
+
+***
+## Accessing Nested Objects
+
+```
+var ourStorage = {
+ "desk": {
+  "drawer": "stapler"
+ },
+ "cabinet": {
+  "top drawer": {
+   "folder1": "a file",
+   "folder2": "secrets"
+  },
+  "bottom drawer": "soda"
+ }
+};
+ourStorage.cabinet["top drawer"].folder2; // "secrets"
+ourStorage.desk.drawer; // "stapler"
+```
+
+***
+## Accessing Nested Arrays
+
+```
+var ourPets = [
+ {
+  animalType: "cat",
+  names: [
+   "Meowzer",
+   "Fluffy",
+   "Kit Kat"
+  ]
+ },
+ {
+  animalType: "dog",
+  names: [
+   "Spot",
+   "Bowser",
+   "Frankie"
+  ]
+ }
+];
+ourPets[0].names[1]; // Fluffy
+ourPets[1].names[0]; // Spot
+```
+
+***
+## 
