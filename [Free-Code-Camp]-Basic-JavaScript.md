@@ -1125,3 +1125,5 @@ We can also use regular expression selectors like \s to find whitespace characte
 
 As example, \s will match any whitespace, and \S will match anything that isn't whitespace: `/\S/g`
 
+***
+## [Back to top](#)
