@@ -94,4 +94,56 @@ singleVal = array.reduce(function(array, singleVal) {
 ```
 
 ***
-## 
+## Filter Arrays with filter
+
+The filter method is used to iterate through an array and filter our elements where a given condition is not true. Filter is passed a callback function which takes the current value as an argument. Any array element for which the callback returns true will be kept and elements that return false will be filtered out. The follow code is an example of using filter to remove array elements that are equal to five.
+
+```
+array = array.filter(function(val) {
+ return val !== 5;
+});
+```
+
+***
+## Sort arrays with sort
+
+You can use the method sort to easily sort the values in an array alphabetically or numerically. Sort alters the array, unlike previous methods. Sort can be passed a compare function as a callback. This array sorts from largest to smallest.
+
+```
+var array = [1,12,21,2];
+array.sort(function(a, b) {
+ return b - a;
+});
+```
+
+***
+## Reverse Arrays with reverse
+
+```
+var myArray = [1,2,3];
+myArray.reverse(); // returns [3,2,1]
+```
+
+***
+## Concatenate Arrays with concat
+
+Concat can be used to merge the contents of two arrays into one. Concat takes an array as an argument and returns a new array with the elements of this array concatenated onto the end. Here is an example of concat being used to concatenate otherArray onto the end of oldArray: `newArray = oldArray.concat(otherArray);`
+
+***
+## Split Strings with split
+
+Split uses the argument you pass in as a delimiter to determine which points the string should be split at. Here is an example of split being used to split a string at every s character: `var array = string.split('s');`
+
+***
+## Join Strings with join
+
+The follow is an example of using join to join all of the elements of an array into a string with all the elements separated by the word and.
+
+```
+var veggies = ["Celery", "Radish", "Carrot", "Potato"];
+var salad = veggies.join(" and ");
+console.log(salad); // "Celery and Radish and Carrot and Potato"
+```
+
+***
+## [Back to top]()
