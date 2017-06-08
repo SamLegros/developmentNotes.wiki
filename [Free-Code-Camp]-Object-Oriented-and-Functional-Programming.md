@@ -146,4 +146,4 @@ console.log(salad); // "Celery and Radish and Carrot and Potato"
 ```
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Object-Oriented-and-Functional-Programming#declare-javascript-objects-as-variables)
