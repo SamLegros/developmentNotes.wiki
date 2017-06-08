@@ -984,4 +984,144 @@ ourPets[1].names[0]; // Spot
 ```
 
 ***
-## 
+## Iterate with JavaScript For Loops
+
+The for loop runs for a specific number of times. For loops are declared with three optional expressions separated by semicolons: `for ([initialization]; [condition]; [final-expression])`
+
+The condition statement is evaluated at the beginning of every loop iteration and will continue as long as it evaluates to true. The final-expression is executed at the end of each loop iteration, prior to the next condition check and is usually used to increment or decrement your loop counter.
+
+```
+var ourArray = [];
+for (var i = 0; i < 5; i++) {
+ ourArray.push(i);
+}
+// ourArray now contains [0,1,2,3,4]
+```
+
+***
+## Iterate Odd Numbers with a For Loop
+
+```
+var ourArray = [];
+for (var i = 0; i < 10; i += 2) {
+ ourArray.push(i);
+} // ourArray now contains [0,2,4,6,8]
+```
+
+***
+## Count Backwards With a For Loop
+
+```
+var ourArray = [];
+for (var i = 10; i > 0; i -= 2) {
+ ourArray.push(i)
+} // ourArray now contains [10,8,6,4,2]
+```
+
+***
+## Iterate Through An Array with a For Loop
+
+```
+var arr = [10,9,8,7,6];
+for (var i = 0; i < arr.length; i++) {
+ console.log(arr[i]);
+} // Remember that Arrays have zero-based numbering, so the last index of the array is length-1
+```
+
+***
+## Nesting For Loops
+
+```
+var arr = [
+ [1,2], [3,4], [5,6]
+];
+for (var i = 0; i < arr.length; i++) {
+ for (var j = 0; j < arr[i].length; j++) {
+  console.log(arr[i][j]);
+ }
+}
+```
+
+***
+## Iterate with JavaScript While Loops
+
+```
+var ourArray = [];
+var i = 0;
+while (i < 5) {
+ ourArray.push(i);
+ i++;
+} // ourArray now contains [0,1,2,3,4]
+```
+
+***
+## Profile Lookup
+
+```
+var contacts = [
+ {
+  "name": "Sam",
+  "number": "123"
+ },
+ {
+  "name": "Kat",
+  "number": "123",
+  "likes": "dogs"
+ }
+];
+function lookUp(firstName, prop) {
+ for (var i = 0; i < contacts.length; i++) {
+  if (contacts[i].name === firstName) {
+   if (contacts[i].hasOwnProperty(prop)) {
+    return contacts[i][prop];
+   } else {
+    return "No such property";
+   }
+  }
+ }
+ return "No such contact";
+}
+```
+
+***
+## Generate Random Fractions with JavaScript
+
+JavaScript has a Math.random() function that generates a random decimal number between 0 (inclusive) and not quite up to 1 (exclusive): `var a = Math.random();`
+
+***
+## Generate Random Whole Numbers with JavaScript
+
+We are calling the Math.random(), multiplying the result by 20, then passing the value to Math.floor() function to round the value down to the nearest whole number: `Math.floor(Math.random() * 20);`
+
+***
+## Generate Random Whole Numbers within a Range
+
+You need to define a minimum and maximum range: `Math.floor(Math.random() * (max - min + 1)) + min`
+
+***
+## Sift through Text with Regular Expressions
+
+Regular expressions are used to find certain words or patterns inside of strings. To find the word 'the' in the string 'the dog chased the cats', we could used the regular expression: `/the/gi`
+`-` / is the start of the regular expression
+`the` is the pattern we want to match
+`/` is the end of the regular expression
+`g` means global, which causes the pattern to return all matches in the string, not just the first one
+`i` means that we want to ignore the case (uppercase or lowercase) when searching for the pattern
+
+***
+## Find Numbers with Regular Expressions
+
+The digital selector \d which is used to retrieve one digit (0-9) in a string: `/\d/g`
+
+Appending a plus sign + after the selector allows this regular expression to match one or more digits: `/\d+/g`
+
+***
+## Find Whitespace with Regular Expression
+
+We can also use regular expression selectors like \s to find whitespace characters (" " (space), \r (the carriage return), \n (newline), \t (tab), and \f (the form feed). It looks like: `/\s+/g`
+
+***
+## Invert Regular Expression Matches with JavaScript
+
+As example, \s will match any whitespace, and \S will match anything that isn't whitespace: `/\S/g`
+
