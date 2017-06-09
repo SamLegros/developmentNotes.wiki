@@ -19,7 +19,7 @@ When a user clicks the "Get Message" button, we change the text of the element w
 $("#getMessage").on("click", function() {
  $(".message").html("Here is the message");
 });
-'''
+```
 
 ***
 ## Get JSON with the jQuery getJSON Method
