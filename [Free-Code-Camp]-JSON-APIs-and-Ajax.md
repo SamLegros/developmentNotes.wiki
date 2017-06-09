@@ -4,9 +4,11 @@ APIs - Application Programming Interfaces
 
 This function runs such that all of the code inside of it executes only once our page has finished loading: `$(document).ready()`
 
-`$("#getMessage").on("click", function() {
+```
+$("#getMessage").on("click", function() {
 
-});`
+});
+```
 
 ***
 ## Change Text with Click Events
