@@ -14,6 +14,8 @@
 
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Object-Oriented-and-Functional-Programming">Object Oriented and Functional Programming</a></li>
 
+<li><a href=#">Basic Algorithm Scripting <em>[coming soon]</em></a></li>
+
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-JSON-APIs-and-Ajax">JSON APIs and Ajax</a></li>
 
 </ul><!-- End of secondary ul -->
