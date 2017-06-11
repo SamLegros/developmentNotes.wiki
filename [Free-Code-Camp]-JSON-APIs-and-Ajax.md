@@ -82,14 +82,3 @@ if (navigator.geolocation) {
 
 ***
 ## [Back to top](https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-JSON-APIs-and-Ajax#trigger-click-events-with-jquery)
-
-***
-## Test
-
-`<div>Hi</div>`
-
-```
-var myfunction() {
- hi;
-}
-```
