@@ -52,3 +52,138 @@ function palindrome(str) {
 }
 palindrome("_eye"); // returns True
 ```
+
+***
+## Find the Longest Word in a String
+
+Return the length of the longest word in the provided sentence, the response should be a number.
+
+```
+function findLongestWord(str) {
+ var myArray = str.split(' ');
+ var wordLength = 0;
+ for (var i = 0; i < myArray.length; i++) {
+  if(myArray[i].length > wordLength) {
+   wordLength = myArray[i].length;
+  }
+ }
+ return wordLength;
+}
+findLongestWord("The quick brown fox jumped over the lazy dog"); // returns 6 (for jumped)
+```
+
+***
+## Title Case a Sentence
+
+Return the provided string with the first letter of each word capitalized, the rest of the word should be lowercase. For the purpose of this exercise, the words like "the" and "of" should also be capitalized.
+
+```
+function titleCase(str) {
+ var myArray = str.toLowerCase().split(' ');
+ for (var i = 0; i < myArray.length; i++) {
+  myArray[i] = myArray[i].charAt(0).toUpperCase() + myArray[i].slice(1);
+ }
+ return myArray.join(' ');
+}
+titleCase("I'm a little tea pot"); // returns I'm A Little Tea Pot
+```
+
+***
+## Return Largest Numbers in Arrays
+
+Return an array consisting of the largest number from each provided sub-array. For simplicity, the provided array will contain exactly 4 sub-arrays.
+
+```
+function largestOfFour(arr) {
+ var largestNumber = [0, 0, 0, 0];
+ for (var i = 0; i < arr.length; i++) {
+  for (var j = 0; j < arr[i].length; j++) {
+   if (arr[i][j] > largestNumber[i]) {
+    largestNumber[i] = arr[i][j];
+   }
+  }
+ }
+ return largestNumber;
+}
+largestofFour([[4, 5, 1, 3], [13, 27, 18, 26], [32, 35, 37, 39], [1000, 1001, 857, 1]]); // returns [27,5,39,1001]
+```
+
+***
+## Confirm the Ending
+
+Check if a string (first argument, str) ends with the given target string (second argument, target). This exercise can be solved with `.endsWith()`, but we will use the JavaScript substring methods instead.
+
+```
+function confirmEnding(str, target) {
+ if (str.substr(-target.length) === target) {
+  return true;
+ } else {
+  return false;
+ }
+}
+confirmEnding("Bastian", "n"); // returns true
+```
+
+***
+## Repeat a string repeat a string
+
+Repeat a given string (first argument) num times (second argument). Return an empty string is num is not a positive number.
+
+```
+function repeatStringNumTimes(str, num) {
+ if (num >= 0) {
+  var resultString = str.repeat(num);
+  return resultString;
+ } else {
+  return '';
+ }
+}
+repeatStringNumTimes("abc", 3); // returns abcabcabc
+```
+
+***
+## Truncate a string
+
+Truncate a string (first argument) if it is longer than the given maximum string length (second argument). Return the truncated string with a ... ending. Note that inserting the three dots to the end will add to the string length. However, if the given maximum string length num is less than or equal to 3, then the addition of three dots does not add to the string length in determining the truncated string.
+
+```
+function truncateString(str, num) {
+ if (str.length > num && num > 3) {
+  return str.slice(0, (num-3)) + '...';
+ } else if (str.length > num && num <= 3) {
+  return str.slice(0, num) + '...';
+ } else {
+  return str;
+ }
+}
+truncateString("A-tisket a-tasket A green and yellow basket", 11); // returns A-tisket...
+```
+
+***
+## Chunky Monkey
+
+Write a function that splits an array (first argument) into groups the length of size (second argument) and returns them as a two-dimensional array.
+
+```
+function chunkArrayInGroups(arr, size) {
+ var temp = [];
+ var result = [];
+ for (var a = 0; a < arr.length; a++) {
+  if (a % size !== size - 1) {
+   temp.push(arr[a]);
+  } else {
+   temp.push(arr[a]);
+   result.push(temp);
+   temp = [];
+  }
+ }
+ if (temp.length !== 0) {
+  result.push(temp);
+  return result;
+ }
+}
+chunkArrayInGroups(["a", "b", "c", "d"], 2); // returns [["a", "b"], ["c", "d"]]
+```
+
+***
+## 
