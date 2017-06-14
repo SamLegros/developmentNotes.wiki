@@ -268,7 +268,7 @@ function getIndexToIns(arr, num) {
  return arr.length;
 }
 getIndexToIns([40, 60], 50); // returns 1
-``
+```
 
 ***
 ## Caesars Cipher
@@ -292,4 +292,4 @@ rot13("SERR PBQR PNZC); // returns FREE CODE CAMP
 ```
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Basic-Algorithm-Scripting#reverse-a-string)
