@@ -186,4 +186,49 @@ chunkArrayInGroups(["a", "b", "c", "d"], 2); // returns [["a", "b"], ["c", "d"]]
 ```
 
 ***
+## Slasher Flick
+
+Return the remaining elements of an array after chopping off n elements from the head. The head means the beginning of the array, or the zeroth index.
+
+```
+function slasher(arr, howMany) {
+ arr.splice(0, howMany);
+ return arr;
+}
+slasher([1, 2, 3], 2); // returns 3
+```
+
+***
+## Mutations
+
+Return true if the string in the first element of the array contains all of the letters of the string in the second element of the array. For example, `["hello", "Hello"]` should return true because all of the letters in the second string are present in the first, ignoring the case. The arguments `["hello", "hey"]` should return false because the string "hello" doesn't contain a "y". Lastly, `["Alien", "line"]` should return true because all of the letters in "line" are present in "Alien".
+
+```
+function mutation(arr) {
+ var test = arr[1].toLowerCase();
+ var target = arr[0].toLowerCase();
+ for (i = 0; i < test.length; i++) {
+  if (target.indexOf(test[i]) < 0) {
+   return false;
+  } else {
+   return true;
+  }
+ }
+}
+mutation(["hello", "hey"]); // returns False
+```
+
+***
+## Falsy Bouncer
+
+Remove all falsy values from an array. False values in JavaScript are false, null, 0, "", undefined, and NaN.
+
+```
+function bouncer(arr) {
+ return arr.filter(Boolean);
+}
+bouncer([7, "ate", "", false, 9]); // returns [7, "ate", 9]
+```
+
+***
 ## 
