@@ -231,4 +231,65 @@ bouncer([7, "ate", "", false, 9]); // returns [7, "ate", 9]
 ```
 
 ***
-## 
+## Seek and Destroy
+
+You will be provided with an initial array (first argument), followed by one or more arguments. Remove all elements from the initial array that are of the same values as these arguments.
+
+```
+function destroyer(arr) {
+ var args = Array.prototype.slice.call(arguments);
+ for (var i = 0; i < arr.length; i++) {
+  for (var j = 0; j < args.length; j++) {
+   if (arr[i] === args[j]) {
+    delete arr[i];
+   }
+  }
+ }
+ return arr.filter(Boolean);
+}
+destroyer([1, 2, 3, 1, 2, 3], 2, 3); // returns [1, 1]
+```
+
+***
+## Where do I belong
+
+Return the lowest index at which a value (second argument) should be inserted into an array (first argument) once it has been sorted. The returned value should be a number. For example, `getIndexToIns([1,2,3,4], 1.5)` should return 1 because it is greater than 1 (index 0), but less than 2 (index 1).
+
+```
+function getIndexToIns(arr, num) {
+ arr.sort(function(a, b) {
+  return a-b;
+ });
+ for (var a = 0; a < arr.length; a++) {
+  if (arr[a] >= num) {
+   return parseInt(a);
+  }
+ }
+ return arr.length;
+}
+getIndexToIns([40, 60], 50); // returns 1
+``
+
+***
+## Caesars Cipher
+
+Also known as shift cipher, where the letters are shifted by some set amount.  A common modern use of the ROT13 cipher, where the values of the letters are shifted by 13 places. Write a function which takes a ROT13 encoded string as input and returns a decoded string. All letters will be uppercase. Do not transform any non-alphabetical characters (i.e. spaces, punctuation), but do pass them on.
+
+```
+function rot13(str) {
+ return str.split('');
+ .map.call(str, function(char) {
+  x = char.charCodeAt(0);
+  if (x < 65 || x > 90) {
+   return String.fromCharCode(x);
+  } else if (x < 78) {
+   return String.fromCharCode(x + 13);
+  }
+  return String.fromCharCode(x - 13);
+ }).join('');
+}
+rot13("SERR PBQR PNZC); // returns FREE CODE CAMP
+```
+
+***
+## [Back to top]()
