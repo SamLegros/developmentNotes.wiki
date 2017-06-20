@@ -135,4 +135,4 @@ You can also delete the branch from your fork on GitHub: `$ git push REMOTENAME 
 Lastly, you can pull from the original upstream repository: `$ git pull upstream gh-pages`
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Git#save-your-code-revisions-forever-with-git)
