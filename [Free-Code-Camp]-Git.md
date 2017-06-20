@@ -63,3 +63,14 @@ A .gitignore is a list of files that Git should not track, for instance, files w
 
 A license file is the type of license you put on your project, information on the types of licenses at <a href="https://choosealicense.com/">choosealicense.com</a>.
 
+You can have multiple remotes for a project, so each requires a name. For your main one, this is commonly named origin.
+
+Add remote connections: `$ git remote add URL`
+
+The default first Git branch is named master. When you push (and later pull) from a project, you tell Git the branch name you want and the name of the remote that it lives on.
+
+Send our branch named master to our remote on GitHub named origin: `$ git push origin master`
+
+Pull changes: `$ git pull REMOTENAME BRANCHNAME`
+
+View remote connections: `$ git remote -v`
