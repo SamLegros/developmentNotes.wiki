@@ -95,3 +95,44 @@ Create a branch (case sensitive): `$ git branch BRANCHNAME`
 
 Similar to using cd to change directory in terminal, you checkout a branch: `$ git checkout BRANCHNAME`
 
+List the branches: `$ git branch`
+
+Rename the branch you're currently on: `$ git branch -m NEWBRANCHNAME`
+
+***
+## It's a Small World
+
+Add collaborators to your repository, they are GitHub users who are given permission to make edits to a repository owned by someone else: `github.com/YOURUSERNAME/patchwork/settings/collaboration
+`
+
+***
+## Pull, Never Out of Date
+
+Keep up to date with the latest state of a repository, you do this by pulling in any changes that made have been made.
+
+See if a contributor has made any changes to your branch by pulling in from the remote named original on GitHub: `$ git pull REMOTENAME BRANCHNAME`
+
+See changes to the remote before you pull in: `$ git fetch --dry-run`
+
+***
+## Requesting you Pull, Please
+
+When you make changes and improvements to a project you've forked, often you'll want to send those changes to the maintainer of the original and request that they pull the changes into the original, that's a pull request.
+
+Often GitHub will detect when you've pushed a branch to fork, and display a 'Compare & pull request' button at the top of both the original and forked repositories. If this button doesn't show up, or something goes wrong, this might <a href="http://jlord.us/git-it/challenges/requesting_you_pull_please.html">help</a>.
+
+***
+## Merge Tada
+
+First, move into the branch you want to merge into: `$ git checkout gh-pages`
+
+Now tell Git what branch you want to merge in (add-SamLegros): `$ git merge BRANCHNAME`
+
+Tidy up be deleting your feature (add-SamLegros) branch now that is has been merged: `$ git branch -d BRANCHNAME`
+
+You can also delete the branch from your fork on GitHub: `$ git push REMOTENAME --delete BRANCHNAME`
+
+Lastly, you can pull from the original upstream repository: `$ git pull upstream gh-pages`
+
+***
+## [Back to top]()
