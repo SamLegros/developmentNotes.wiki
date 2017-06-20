@@ -53,4 +53,13 @@ To add all files changes: `$ git add <FILENAME>`
 Add your GitHub username to your configuration: `$ git config -- global user.username SamLegros`
 
 ***
-## 
+## Remote Control
+
+When you put something on GitHub, that copy lives on one of GitHub's servers. This makes it a remote repository because it's not on your computer, but on a server, "remote" and somewhere else. By pushing your local (on your computer) changes to it, you keep it up to date. Others can always get the latest from your project by pulling your changes down from the remote (and onto their computer). This is how everyone can work on a project together without needing access to your computer where your local copy is stored.
+
+A readme explains what the project is, how to use it, and often times, how to contribute (though sometimes there is an extra file, contributing.md, for those details).
+
+A .gitignore is a list of files that Git should not track, for instance, files with passwords!
+
+A license file is the type of license you put on your project, information on the types of licenses at <a href="https://choosealicense.com/">choosealicense.com</a>.
+
