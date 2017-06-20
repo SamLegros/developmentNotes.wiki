@@ -74,3 +74,24 @@ Send our branch named master to our remote on GitHub named origin: `$ git push o
 Pull changes: `$ git pull REMOTENAME BRANCHNAME`
 
 View remote connections: `$ git remote -v`
+
+***
+## Forks and Clones
+
+When you fork a repository, you're creating a copy of it on your GitHub account. Your fork begins its life as a remote repository. Forks are used for creating your own version of a project or contributing back fixes or features to the original project. Once a project is forked, you then clone (aka copy) if from GitHub to your computer to work on it locally.
+
+You can leave the folder you're current in (and be in the folder that it was inside of) by 'changing directory' with two dots: `$ cd ..`
+
+Clone a remote repository: `$ git clone URL`
+
+Add a remote connection, this will be able to pull in changes from the original repository source, often people name this 'upstream': `$ git remote add upstream URL`
+
+***
+## Branches Aren't Just For Birds
+
+Git repositories use branches to isolate work when needed. It's common practice when working on a project or with others to create a branch to keep your changes in until they are ready. This way you can do your work while the main, commonly named master, branch stays stable. When your branch is ready, you merge it back into master.
+
+Create a branch (case sensitive): `$ git branch BRANCHNAME`
+
+Similar to using cd to change directory in terminal, you checkout a branch: `$ git checkout BRANCHNAME`
+
