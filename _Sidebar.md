@@ -4,6 +4,10 @@
 
 <ul><!-- Secondary ul -->
 
+<li><a href="#">Front End Development Certification</a></li>
+
+<ul><!-- Tertiary ul -->
+
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS">HTML5 and CSS</a></li>
 
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Responsive-Design-with-Bootstrap">Responsive Design with Bootstrap</a></li>
@@ -18,5 +22,6 @@
 
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-JSON-APIs-and-Ajax">JSON APIs and Ajax</a></li>
 
+</ul><!-- End of tertiary ul -->
 </ul><!-- End of secondary ul -->
 </ul><!-- End of main ul -->
