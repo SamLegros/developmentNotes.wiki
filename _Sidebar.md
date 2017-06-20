@@ -1,10 +1,10 @@
 <ul><!-- Main ul -->
 
-<li><b><a href="https://www.freecodecamp.com/samlegros" target="_blank">Free Code Camp</a></li>
+<li><a href="https://www.freecodecamp.com/samlegros" target="_blank"><b>Free Code Camp</b></a></li>
 
 <ul><!-- Secondary ul -->
 
-<li><a href="#">Front End Development Certification</a></li>
+<li><a href="#"><b>Front End Development Certification</b></a></li>
 
 <ul><!-- Tertiary ul -->
 
