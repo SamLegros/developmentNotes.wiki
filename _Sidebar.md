@@ -26,8 +26,10 @@
 
 <li><a href="#"><b>Back End Development Certification</b></a></li>
 
-</ul><!-- End of secondary ul -->
+<ul><!-- Tertiary ul -->
 
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Automated-Testing-and-Debugging">Automated Testing and Debugging</a></li>
 
+</ul><!-- End of tertiary ul -->
+</ul><!-- End of secondary ul -->
 </ul><!-- End of main ul -->
