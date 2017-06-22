@@ -146,3 +146,64 @@ INSERT INTO adds a new row to a table.
 SELECT queries data from a table.
 ALTER TABLE changes an existing table.
 DELETE FROM deletes rows from a table.
+
+[SQL Glossary](https://www.codecademy.com/articles/sql-commands)
+[Relational Database Management Systems](https://www.codecademy.com/articles/sql-rdbms)
+
+***
+## Queries - 1
+
+One of the core purposes of the SQL language is to retrieve information stored in a database. This is commonly referred to as querying. Queries allow us to communicate with the database by asking questions and having the result set return data relevant to the question.
+
+Take a look at the name and imdb_rating of every movie in the database: `SELECT name, imdb_rating FROM movies`
+
+***
+## Queries - 2
+
+`SELECT name, imdb_rating FROM movies`
+
+We learned that SELECT is used every time you want to query data from a database.
+
+Multiple columns can be queried at once be separating column names with a comma. By specifying name, imdb_rating, the result set contains a name and imdb_rating column.
+
+`SELECT DISTINCT genre FROM movies;`
+
+***
+## Queries - 3
+
+`SELECT DISTINCT genre FROM movies;`
+
+SELECT DISTINCT is used to return unique values in the result set. It filters out all duplicate values. Here, the result set lists each genre in the movies table exactly once.
+
+SELECT DISTINCT specifies that the statement is going to be a query that returns unique values in the specified columns.
+genre is the name of the column to display in the result set.
+FROM movies indicates the table name to query from.
+
+`SELECT * FROM movies WHERE imdb_rating > 8;`
+
+***
+## Queries - 4
+
+`SELECT * FROM movies WHERE imdb_rating > 8;`
+
+This statement filters the result set to only include movies with IMDb ratings greater than 8.
+
+WHERE is a clause that indicates you want to filter the result set to include only rows where the following condition is true.
+imdb_rating > 8 is a condition that filters the result set. Here, only rows with a value greater than 8 in the imdb_rating column will be returned in the result set.
+> is an operator. Operators create a condition that can be evaluated as either true or false. Common operators are used with the WHERE clause are:
+= equals
+!= not equals
+> greater than
+< less than
+>= greater than or equal to
+<= less than or equal to
+
+`SELECT * FROM movies WHERE name LIKE 'Se_en';`
+
+***
+## Queries - 5
+
+`SELECT * FROM movies WHERE name LIKE 'Se_en'`
+
+LIKE can be a useful operator when you want to compare similar values. Here, we are comparing two movies with the same name but spelled differently.
+LIKE is a special
