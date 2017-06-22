@@ -10,15 +10,18 @@ Example SQL command (celebs is the name of the table): `SELECT * FROM celebs;`
 ## Manipulation - 2
 
 A relational database is a database that organizes information into one or more tables. Here the relational database contains one table.
+
 A table is a collection of data organized into rows and columns. Tables are sometimes referred to as relations.
+
 A columns is a set of data values of a particular type.
+
 A row is a single record in a table.
 
 All data stored in a relational database is of a certain data type. Some of the most common data types are:
-Integer, a positive or negative whole number.
-Text, a text string.
-Date, the date formatted as YYYY-MM-DD for the year, month, and day.
-Real, a decimal value.
+- Integer, a positive or negative whole number.
+- Text, a text string.
+- Date, the date formatted as YYYY-MM-DD for the year, month, and day.
+- Real, a decimal value.
 
 ***
 ## Manipulation - 3
@@ -64,9 +67,13 @@ View the row we just created: `SELECT * FROM celebs`
 `INSERT INTO celebs (id, name, age) VALUES (1, 'Sam Legros', 21)`
 
 This INSERT statement inserts new rows into a table. You can use the INSERT statement when you want to add new records.
+
 INSERT INTO is a clause that adds the specified rows or row.
+
 celebs is the name of the table the row is added to.
+
 (id, name, age) is a parameter identifying the columns that data will be inserted into.
+
 VALUES is a clause that indicates the data being inserted into.
 
 (1, 'Sam Legros', 21) is a parameter identifying the values being inserted. 1 is an integer that will be inserted into the id column. 'Sam Legros' is text that will be inserted into the name column. 21 is an integer that will be inserted into the age column.
@@ -79,12 +86,14 @@ Look at the names in the table: `SELECT name FROM celebs;`
 `SELECT name FROM celebs;`
 
 SELECT statements are used to fetch data from a database. Here, SELECT returns all data in the name column of the celebs table.
+
 SELECT is a clause that indicates that the statement is a query. You will use SELECT every time you query data from.
+
 FROM celebs specifies the name of the table to query data from. In this statement, data is queried from the celebs table.
 
 Query data from all columns in a table with SELECT: `SELECT * FROM celebs`
 
-* is a character that allows you select every column in a table without having to name one individually. Here, the result set contains every column in the celebs table. SELECT statements always return a new table called the result set.
+[*] is a character that allows you select every column in a table without having to name one individually. Here, the result set contains every column in the celebs table. SELECT statements always return a new table called the result set.
 
 ***
 ## Manipulation - 7
@@ -92,9 +101,15 @@ Query data from all columns in a table with SELECT: `SELECT * FROM celebs`
 `UPDATE celebs SET age = 22 WHERE id = 1;`
 
 The UPDATE statement edits a row in the table. You can use the UPDATE statement when you want to change existing records.
+
 UPDATE is a clause that edits a row in the table.
+
 celebs in the name of the table.
-SET is a clause that indicates the columns to edit. age is the name of the column that is going to be updated. 22 is the new value that is going to be inserted into the age column.
+
+SET is a clause that indicates the columns to edit. age is the name of the column that is going to be updated. 
+
+22 is the new value that is going to be inserted into the age column.
+
 WHERE is a clause that indicates which row(s) to update with the new column value. Here the row with a 1 in the id column is the row that will have the age updated to 22.
 
 Add a new column to the table:
@@ -110,9 +125,13 @@ SELECT * FROM celebs;
 `ALTER TABLE celebs ADD COLUMN celebs ADD COLUMN twitter_handle TEXT`
 
 The ALTER TABLE statement added a new column to the table. You can use this command when you want to add columns to a table.
+
 ALTER TABLE is a clause that lets you make the specified changes.
+
 celebs is the name of the table that is being changed.
+
 ADD COLUMN is a clause that lets you add a new column to a table. twitter_handle is the name of the new column being added. TEXT is the data type for the new column.
+
 NULL is a special value in SQL that represents missing or unknown data. Here, the rows that existed before the column was added have NULL values for twitter_handle.
 
 Update the table to include a twitter handle:
@@ -130,9 +149,13 @@ Delete all of the rows that have a NULL value in the twitter column: `DELETE FRO
 `DELETE FROM celebs WHERE twitter_handle IS NULL;`
 
 The DELETE FROM statement deletes one or more rows from a table. You can use the statement when you want to delete existing records.
+
 DELETE FROM is a clause that lets you deletes rows from a table.
+
 celebs is the name of the table we want to delete rows from.
+
 WHERE is a clause that lets you select which rows you want to delete. Here we want to delete all of the rows where the twitter_handle column IS NULL.
+
 IS NULL is a condition is SQL that returns true when the value is NULL and false otherwise.
 
 ***
@@ -141,10 +164,15 @@ IS NULL is a condition is SQL that returns true when the value is NULL and false
 SQL is a programming language designed to manipulate and manage data stored in relational databases. A relational database is a database that organizes information into one or more tables. A table is a collection of data organized into rows and columns.
 
 A statement is a string of characters that the database recognizes as a valid command.
+
 CREATE TABLE creates a new table.
+
 INSERT INTO adds a new row to a table.
+
 SELECT queries data from a table.
+
 ALTER TABLE changes an existing table.
+
 DELETE FROM deletes rows from a table.
 
 [SQL Glossary](https://www.codecademy.com/articles/sql-commands)
@@ -176,7 +204,9 @@ Multiple columns can be queried at once be separating column names with a comma.
 SELECT DISTINCT is used to return unique values in the result set. It filters out all duplicate values. Here, the result set lists each genre in the movies table exactly once.
 
 SELECT DISTINCT specifies that the statement is going to be a query that returns unique values in the specified columns.
+
 genre is the name of the column to display in the result set.
+
 FROM movies indicates the table name to query from.
 
 `SELECT * FROM movies WHERE imdb_rating > 8;`
@@ -189,7 +219,9 @@ FROM movies indicates the table name to query from.
 This statement filters the result set to only include movies with IMDb ratings greater than 8.
 
 WHERE is a clause that indicates you want to filter the result set to include only rows where the following condition is true.
+
 imdb_rating > 8 is a condition that filters the result set. Here, only rows with a value greater than 8 in the imdb_rating column will be returned in the result set.
+
 > is an operator. Operators create a condition that can be evaluated as either true or false. Common operators are used with the WHERE clause are:
 = equals
 != not equals
@@ -206,4 +238,48 @@ imdb_rating > 8 is a condition that filters the result set. Here, only rows with
 `SELECT * FROM movies WHERE name LIKE 'Se_en'`
 
 LIKE can be a useful operator when you want to compare similar values. Here, we are comparing two movies with the same name but spelled differently.
-LIKE is a special
+
+LIKE is a special operator used with the WHERE clause to search for a specific pattern in a column.
+
+name LIKE Se_en is a condition evaluating the name column for a specific pattern.
+
+Se_en represents a pattern with a wildcard character. The _ means you can substitute any individual character here without breaking the pattern. The names Seven and Se7en both match this pattern.
+
+`SELECT * FROM movies WHERE name LIKE 'a%';`
+
+`SELECT * FROM movies WHERE name LIKE '%man%'`
+
+***
+## Queries - 6
+
+`SELECT * FROM movies WHERE name LIKE 'A%'`
+
+This statement filters the result set to only include movies with names that begin with the letter 'A'.
+
+% is a wildcard character that matches zero or more missing letters in the pattern. A% matches all movies with names that begin with an 'A'. %a matches all movies that end with an 'a'.
+
+`SELECT * FROM movies WHERE name LIKE '%man%'`
+
+You can use % both before and after a pattern. Here, any movie that contains the word "man" in its name will be returned in the result set. Notice, that LIKE is not case sensitive. "Batman" and "Man Of Steel" both appear in the result set.
+
+`SELECT * FROM movies WHERE name BETWEEN 'A' AND 'J'`
+
+`SELECT * FROM movies WHERE year BETWEEN 1990 and 2000`
+
+***
+## Queries - 7
+
+The BETWEEN operator is used to filter the result set within a certain range. The values can be numbers, text or dates.
+
+`SELECT * FROM movies WHERE name BETWEEN 'A' AND 'J';`
+
+This statement filters the result set to only include movies with names that begin with letters 'A' up to but not including 'J'.
+
+`SELECT * FROM movies WHERE year BETWEEN 1990 AND 2000;`
+
+In this statement, the BETWEEN operator is being used to filter the result set to only include movies with years between 1990 up to and including 2000.
+
+`SELECT * FROM movies WHERE year BETWEEN 1990 and 2000 and genre = 'comedy';`
+
+***
+## Queries - 8
