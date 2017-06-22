@@ -470,3 +470,6 @@ MIN() takes the column name as an argument and returns the smallest value in tha
 AVG() takes a column name as an argument and returns the average value for that column.
 
 ROUND() take two arguments, a column name and the number of decimal places to round the values in that column.
+
+***
+## Multiple Tables - 1
