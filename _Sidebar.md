@@ -1,5 +1,7 @@
 <ul><!-- Main ul -->
 
+<li><a href="https://www.codecademy.com/SamLegros" target="_blank"><b>Codecademy</b></a></li>
+
 <li><a href="https://www.freecodecamp.com/samlegros" target="_blank"><b>Free Code Camp</b></a></li>
 
 <ul><!-- Secondary ul -->
