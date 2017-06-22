@@ -4,7 +4,7 @@
 
 <ul><!-- Secondary ul -->
 
-<li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS">HTML5 and CSS</a></li>
+<li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BCodecademy%5D-Learn-SQL">Learn SQL</a></li>
 
 </ul><!-- End of secondary ul -->
 
