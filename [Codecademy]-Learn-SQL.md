@@ -1,4 +1,4 @@
-## 1
+## Manipulation - 1
 
 SQL - Structured Query Language - is a programming language designed to manage data stored in relational databases. SQL operates through simple, declarative statements. This keeps data accurate and secure, and helps maintain the integrity of databases, regardless of size.
 
@@ -7,7 +7,7 @@ The statements in this module, use SQLite Relational Database Management System 
 Example SQL command (celebs is the name of the table): `SELECT * FROM celebs;`
 
 ***
-## 2
+## Manipulation - 2
 
 A relational database is a database that organizes information into one or more tables. Here the relational database contains one table.
 A table is a collection of data organized into rows and columns. Tables are sometimes referred to as relations.
@@ -21,7 +21,7 @@ Date, the date formatted as YYYY-MM-DD for the year, month, and day.
 Real, a decimal value.
 
 ***
-## 3
+## Manipulation - 3
 
 ```
 CREATE TABLE table_name (
@@ -42,7 +42,7 @@ CREATE TABLE celebs (
 ```
 
 ***
-## 4
+## Manipulation - 4
 
 ```
 CREATE TABLE celebs (
@@ -59,7 +59,7 @@ Add a row to the table: `INSERT INTO celebs (id, name, age) VALUES (1, 'Sam Legr
 View the row we just created: `SELECT * FROM celebs`
 
 ***
-## 5
+## Manipulation - 5
 
 `INSERT INTO celebs (id, name, age) VALUES (1, 'Sam Legros', 21)`
 
@@ -71,7 +71,78 @@ VALUES is a clause that indicates the data being inserted into.
 
 (1, 'Sam Legros', 21) is a parameter identifying the values being inserted. 1 is an integer that will be inserted into the id column. 'Sam Legros' is text that will be inserted into the name column. 21 is an integer that will be inserted into the age column.
 
-Look at the names in the table: `SELECT name FROM celebs`
+Look at the names in the table: `SELECT name FROM celebs;`
 
 ***
-## 
+## Manipulation - 6
+
+`SELECT name FROM celebs;`
+
+SELECT statements are used to fetch data from a database. Here, SELECT returns all data in the name column of the celebs table.
+SELECT is a clause that indicates that the statement is a query. You will use SELECT every time you query data from.
+FROM celebs specifies the name of the table to query data from. In this statement, data is queried from the celebs table.
+
+Query data from all columns in a table with SELECT: `SELECT * FROM celebs`
+
+* is a character that allows you select every column in a table without having to name one individually. Here, the result set contains every column in the celebs table. SELECT statements always return a new table called the result set.
+
+***
+## Manipulation - 7
+
+`UPDATE celebs SET age = 22 WHERE id = 1;`
+
+The UPDATE statement edits a row in the table. You can use the UPDATE statement when you want to change existing records.
+UPDATE is a clause that edits a row in the table.
+celebs in the name of the table.
+SET is a clause that indicates the columns to edit. age is the name of the column that is going to be updated. 22 is the new value that is going to be inserted into the age column.
+WHERE is a clause that indicates which row(s) to update with the new column value. Here the row with a 1 in the id column is the row that will have the age updated to 22.
+
+Add a new column to the table:
+```
+ALTER TABLE celebs ADD COLUMN twitter_handle TEXT;
+
+SELECT * FROM celebs;
+```
+
+***
+## Manipulation - 8
+
+`ALTER TABLE celebs ADD COLUMN celebs ADD COLUMN twitter_handle TEXT`
+
+The ALTER TABLE statement added a new column to the table. You can use this command when you want to add columns to a table.
+ALTER TABLE is a clause that lets you make the specified changes.
+celebs is the name of the table that is being changed.
+ADD COLUMN is a clause that lets you add a new column to a table. twitter_handle is the name of the new column being added. TEXT is the data type for the new column.
+NULL is a special value in SQL that represents missing or unknown data. Here, the rows that existed before the column was added have NULL values for twitter_handle.
+
+Update the table to include a twitter handle:
+```
+UPDATE celebs SET twitter_handle = '@SamLegros' WHERE id = 4;
+
+SELECT * FROM celebs;
+```
+
+Delete all of the rows that have a NULL value in the twitter column: `DELETE FROM celebs WHERE twitter_handle IS NULL;`
+
+***
+## Manipulation - 9
+
+`DELETE FROM celebs WHERE twitter_handle IS NULL;`
+
+The DELETE FROM statement deletes one or more rows from a table. You can use the statement when you want to delete existing records.
+DELETE FROM is a clause that lets you deletes rows from a table.
+celebs is the name of the table we want to delete rows from.
+WHERE is a clause that lets you select which rows you want to delete. Here we want to delete all of the rows where the twitter_handle column IS NULL.
+IS NULL is a condition is SQL that returns true when the value is NULL and false otherwise.
+
+***
+## Manipulation - 10
+
+SQL is a programming language designed to manipulate and manage data stored in relational databases. A relational database is a database that organizes information into one or more tables. A table is a collection of data organized into rows and columns.
+
+A statement is a string of characters that the database recognizes as a valid command.
+CREATE TABLE creates a new table.
+INSERT INTO adds a new row to a table.
+SELECT queries data from a table.
+ALTER TABLE changes an existing table.
+DELETE FROM deletes rows from a table.
