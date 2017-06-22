@@ -283,3 +283,71 @@ In this statement, the BETWEEN operator is being used to filter the result set t
 
 ***
 ## Queries - 8
+
+`SELECT * FROM movies WHERE year BETWEEN 1990 and 2000 AND genre = 'comedy';`
+
+You can combine multiple conditions in a WHERE clause to make the result set more specific and useful. One way of doing this is to use the AND operator.
+
+year BETWEEN 1990 and 2000 is the first condition in the WHERE clause.
+
+AND genre = 'comedy' is the second condition in the WHERE clause.
+
+AND is an operator that combines two conditions. Both conditions must be true for the row to be included in the result set. Here, we use the AND operator to only return movies made between 1990 and 2000 that are also comedies.
+
+`SELECT * FROM movies WHERE genre = 'comedy' OR year < 1980;`
+
+***
+## Queries - 9
+
+`SELECT * FROM movies WHERE genre = 'comedy' OR year < 1980;`
+
+The OR operator can also be used to combine more than one condition in a WHERE clause. The OR operator evaluates each condition separately and if any of the conditions are true then the row is added to the result set.
+
+WHERE genre = 'comedy' is the first condition in the WHERE clause.
+
+OR year < 1980 is the second condition in the WHERE clause.
+
+OR is an operator that filters the result set to only include rows where either condition is true.
+
+`SELECT * FROM movies ORDER BY imdb_rating DESC;`
+
+***
+## Queries - 10
+
+`SELECT * FROM movies ORDER BY imdb_rating DESC;`
+
+You can sort the results of your query using ORDER BY. Sorting the results often makes the data more useful and easier to analyze.
+
+ORDER BY is a clause that indicates you want to sort the result set by a particular column either alphabetically or numerically.
+
+imdb_rating is the name of the column that will be sorted.
+
+DESC is a keyword in SQL that is used with ORDER BY to sort the results in descending order (high to low, or Z-A).
+
+It is also possible to sort the result in ascending order. ASC is a keyword in SQL that is used with ORDER BY to sort the results in ascending order (low to high or A-Z).
+
+`SELECT * FROM movies ORDER BY imdb_rating ASC LIMIT 3;`
+
+***
+## Queries - 11
+
+`SELECT * FROM movies ORDER BY imdb_rating DESC LIMIT 3;`
+
+Sometimes even filtered results can return thousands of rows in large databases. In these situations it becomes important to cap the number of rows in a result set.
+
+LIMIT is a clause that lets you specify the maximum number of rows the result set will have. Here, we specify that the result set can not have more than three rows.
+
+***
+## Queries - 12
+
+SELECT is the clause you use every time you want to query information from a database.
+
+WHERE is a popular command that lets you filter the results of the query based on conditions that you specify.
+
+LIKE and BETWEEN are special operators that can be used in a WHERE clause.
+
+AND and OR are special operators that you can use with WHERE to filter the query on two or more conditions.
+
+ORDER BY lets you sort the results of the query in either ascending or descending order.
+
+LIMIT lets you specify the maximum number of rows that the query will return. This is especially important in large tables that have thousands or even millions of rows.
