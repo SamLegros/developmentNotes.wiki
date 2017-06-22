@@ -601,4 +601,4 @@ LEFT OUTER JOIN will return every row in the left table, and if the join conditi
 AS is a keyword in SQL that allows you to rename a column or table in the result set using an alias.
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentnotes/wiki/%5BCodecademy%5D-Learn-SQL#manipulation---1)
