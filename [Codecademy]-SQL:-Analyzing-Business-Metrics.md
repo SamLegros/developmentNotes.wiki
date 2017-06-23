@@ -39,11 +39,26 @@ First, instead of using count(1) to count the rows per date, we'll use round(sum
 
 Second, we need to join in the order_items table because that table has an amount_paid column representing revenue. Complete the query by adding a join clause where orders.id = order_items.order_id.
 
-`select date(ordered_at), round(sum(amount_paid), 2) from orders join order_items on orders.id = order_items.order_id group by 1 order by 1;`
+```
+select date(ordered_at),
+round(sum(amount_paid), 2)
+from orders join order_items on orders.id = order_items.order_id
+group by 1
+order by 1;
+```
 
 Note that the round function rounds decimals to digits, based on the number passed in. Here, round(..., 2) rounds the sum paid to two digits.
 
-Filter the result to the daily revenue of orders of kale smoothies: `select date(ordered_at), round(sum(amount_paid), 2) from orders join order_items on orders.id = order_items.order_id where name = 'kale-smoothie' group by 1 order by 1;`
+Filter the result to the daily revenue of orders of kale smoothies.
+
+```
+select date(ordered_at),
+round(sum(amount_paid), 2)
+from orders join order_items on orders.id = order_items.order_id
+where name = 'kale-smoothie'
+group by 1
+order by 1;
+```
 
 ***
 ## Advanced Aggregates - 5
@@ -55,4 +70,126 @@ No new code.
 
 To get a percent of revenue that each item represents, we need to know the total revenue of each item. We will later divide the per-item total with the overall total revenue.
 
-The following query groups and sum the products by price to get the total revenue for each item: 
+The following query groups and sum the products by price to get the total revenue for each item.
+
+```
+select name, round(sum(amount_paid), 2)
+from order_items
+group by name
+order by 2 desc;
+```
+
+***
+## Advanced Aggregates - 7
+
+A subquery can perform complicated calculations and create filtered or aggregate tables on the fly.
+
+Subqueries are useful when you want to perform an aggregate outside the context of the current query. This will let us calculate the overall total and per-item total at the same time.
+
+```
+select name, round(sum(amount_paid) / (select sum(amount_paid) from order-items) * 100.0, 2)
+as pct
+from order_items
+group by name
+order by 2 desc;
+```
+
+We now have the perfect or revenue each product represents.
+
+Here order by 2 desc sorts by the second column (the percent) to show the products in order of their contribution to revenue.
+
+***
+## Advanced Aggregates - 8
+
+No new code.
+
+***
+## Advanced Aggregates - 9
+
+Let's look at purchases by category. Since our order_items table does not include categories already, we'll need to make some!
+
+Previously we've been using group by with a column (like order_items.name) or a function (like date(orders.ordered_at)).
+
+We can also use group by with expressions. In this case a case statement is just when we need to build our own categories. case statements are similar to if/else in other languages.
+
+Here's the basic structure of a case statement:
+
+```
+case {condition}
+ when {value1} then {result1}
+ when {value2} then {result2}
+ else {result 3}
+end
+```
+
+```
+select
+  case name
+    when 'kale-smoothie'    then 'smoothie'
+    when 'banana-smoothie'  then 'smoothie'
+    when 'orange-juice'     then 'drink'
+    when 'soda'             then 'drink'
+    when 'blt'              then 'sandwich'
+    when 'grilled-cheese'   then 'sandwich'
+    when 'tikka-masala'     then 'dinner'
+    when 'chicken-parm'     then 'dinner'
+    else 'other'
+  end as category, round(1.0 * sum(amount_paid) /
+    (select sum(amount_paid) from order_items) * 100, 2) as pct
+from order_items
+group by 1
+order by 2 desc;
+```
+
+Here 1.0 * is a shortcut to ensure the database represents the percent as a decimal.
+
+***
+## Advanced Aggregates - 10
+
+No new code.
+
+***
+## Advanced Aggregates - 11
+
+While we do know that kale smoothies (and drinks overall) are not driving a lot of revenue, we don't know why. A big part of data analysis is implementing your own metrics to get information out of the piles of data in your database.
+
+In our case, the reason could be that no one likes kale, but it could be something else entirely. To find out, we'll create a metric called reorder rate and see how that compares to the other products.
+
+We'll define reorder rate as the ratio of the total number of orders to the number of people making those orders. A lower ratio means most of the orders are reorders. A higher ratio means more of the orders are first purchases.
+
+Counting the total orders per product is straightforward. We count the distinct order_ids in the order_items table.
+
+Now we need the number of people making these orders.
+
+To get that information, we need to join in the orders table and count unique values in the delivered_to field, and sort by the reorder_rate.
+
+```
+select name, round(1.0 * count(distinct order_id) / count(distinct orders.delivered_to), 2) as reorder_rate
+from order_items
+ join orders on
+  orders.id = order_items.order_id
+group by 1
+order by 2 desc;
+```
+
+***
+## Advanced Aggregates - 12
+
+We learned that while smoothies are not making a lot of money, they have a very high reorder rate. That means these smoothie customers are strong repeat customers.
+
+Instead of recommending smoothies be taken off the menu, we should talk to the smoothie customers and see what they like so much about these smoothies. There could be an opportunity here to expand the product line.
+
+Data aggregation is the grouping of data in summary form.
+
+Daily count is the count of orders in a day.
+
+Daily revenue count is the revenue on orders per day.
+
+Product sum is the total revenue of a product.
+
+Subqueries can be used to perform complicated calculations and create filtered or aggregate tables on the fly.
+
+Reorder rate is the ratio of the total number of orders to the number of people making orders.
+
+***
+## Common Metrics - 1
