@@ -315,3 +315,31 @@ select * from daily revenue order by dt;
 ***
 ## Common Metrics - 9
 
+```
+with daily_revenue as (
+ select
+  date(created_at) as dt,
+  round(sum(price), 2) as rev
+ from purchases
+ where refunded_at is null
+ group by 1
+),
+daily_players as (
+ select
+  date(created_at) as dt,
+  count(distinct user_id) as players
+ from gameplays
+ group by 1
+)
+select
+ daily_revenue.dt,
+ daily_revenue.rev / daily_players.players
+from daily_revenue
+ join daily_players using (dt);
+```
+
+In the final select statement, daily_revenue.dt represents the date, while daily_revenue.rev / daily_players.players is the daily revenue divided by the number of players that day. In full, it represents how much the company is making per player, per day.
+
+***
+## Common Metrics - 10
+
