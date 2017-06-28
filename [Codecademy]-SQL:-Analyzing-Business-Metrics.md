@@ -438,4 +438,4 @@ Daily Average Revenue Per User (ARPU) is the average amount of money across all 
 1 Day Retention is defined as the number of players from Day N who came back to play again on Day N+1.
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5BCodecademy%5D-SQL:-Analyzing-Business-Metrics#--advanced-aggregates---1)
