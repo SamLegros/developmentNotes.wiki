@@ -222,7 +222,7 @@ WHERE is a clause that indicates you want to filter the result set to include on
 
 imdb_rating > 8 is a condition that filters the result set. Here, only rows with a value greater than 8 in the imdb_rating column will be returned in the result set.
 
-> is an operator. Operators create a condition that can be evaluated as either true or false. Common operators are used with the WHERE clause are:
+[>] is an operator. Operators create a condition that can be evaluated as either true or false. Common operators are used with the WHERE clause are:
 = equals
 != not equals
 > greater than
