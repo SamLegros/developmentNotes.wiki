@@ -343,3 +343,99 @@ In the final select statement, daily_revenue.dt represents the date, while daily
 ***
 ## Common Metrics - 10
 
+In our previous query, we used using instead of on in the join clause, this is a special case join:
+```
+from daily_revenue
+ join daily_players using (dt);
+```
+
+When the columns to join have the same name in both tables you can use using instead of on. Our use of the using keyword is in this case equivalent to this clause:
+```
+from daily_revenue
+ join daily_players on
+  daily_revenue.dt = daily_players.dt;
+```
+
+***
+## Common Metrics - 11
+
+Finding our what percent of players are returning to play the next day, this KPI is called 1 Day Retention.
+
+Retention can be defined many different ways, but we'll stick to the most basic definition. For all players on Day N, we'll consider them retained if they came back to play again on Day N+1.
+
+This will let us track whether or not our game is getting "stickier" over time. The stickier our game, the more days players will spend in-game. And more time in-game means more opportunities to monetize and grow the business.
+
+***
+## Common Metrics - 12
+
+By using a self-join, we can make multiple gameplays available on the same row of results. This will enable us to calculate retention.
+
+The power of self-join comes from joining every row to every other row. This makes it possible to compare values from two different rows in the new result set. In our case, we'll compare rows that are one date apart from each user.
+
+```
+select
+ date(g1.created_at) as dt,
+ g1.user_id
+from gameplays as g1
+ join gameplays as g2 on
+  g1.user_id = g2.user_id
+order by 1
+limit 100;
+```
+
+***
+## Common Metrics - 13
+
+1 day retention is defined as the number of players who returns the next day divided by the number of original players, per day.
+
+```
+select
+ date(g1.created_at) as dt,
+ g1.user_id,
+ g2.user_id
+from gameplays as g1
+ join gameplays as g2 on
+  g1.user_id = g2.user_id
+  and date(g1.created_at) = 
+  date(datetime(g2.created_at, '-1 day'))
+order by 1
+limit 100;
+```
+
+This means "only join rows where the date in g1 is one less than the date in g2", which makes it possible to see if users have returned.
+
+The query above won't return meaningful results because we're using an inner join. This type of join requires that the condition be met for all rows, effectively limited our selection to only the users that have returned.
+
+Instead, we want to use a left join, this way, all rows in g1 are preserved, leaving nulls in the rows from g2 where users did not return the next day.
+
+```
+select
+ date(g1.created_at) as dt,
+ round(100 * count(distinct g2.user_id) /
+  count(distinct g1.user_id)) as retention
+from gameplays as g1
+ left join gameplays as g2 on
+  g1.user_id = g2.user_id
+  and date(g1.created_at) = date(datetime(g2.created_at, '-1 day'))
+group by 1
+order by 1
+limit 100;
+```
+
+***
+## Common Metrics - 14
+
+Key Performance Indicators are high level health metrics for a business.
+
+Daily Revenue is the sum of money made per day.
+
+Daily Active Users are the number of unique users seen per day.
+
+Daily Average Revenue Per Purchasing User (ARPPU) is the average amount of money spent by purchasers each day.
+
+Daily Average Revenue Per User (ARPU) is the average amount of money across all users.
+
+1 Day Retention is defined as the number of players from Day N who came back to play again on Day N+1.
+
+***
+## [Back to top]()
