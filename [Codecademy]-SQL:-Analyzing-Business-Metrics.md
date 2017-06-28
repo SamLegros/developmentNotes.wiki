@@ -194,7 +194,7 @@ Reorder rate is the ratio of the total number of orders to the number of people 
 ***
 ## Common Metrics - 1
 
-KPIs - Key Performance Indicators (daily revenue, daily active users, ARPU[average revenue per user], and retention)
+KPIs - Key Performance Indicators (daily revenue, DAU[daily active users], ARPU[average revenue per user], and retention)
 
 Select from purchases table:
 ```
@@ -234,4 +234,84 @@ order by 1;
 
 ***
 ## Common Metrics - 4
+
+DAU is defined as the number of unique players seen in-game each day. It's important to not double count users who played multiple times, so we'll use distinct in our count function. Likewise, Weekly Active Users (WAU) and Monthly Active Users (MAU) are in the same family.
+
+```
+select
+ date(created_at),
+ count(distinct user_id) as dau
+from gameplays
+group by 1
+order by 1;
+```
+
+***
+## Common Metrics - 5
+
+Previously we calculated DAU only per day, so the output we wanted was [date, dau_count]. Now we want DAU per platform making the desired output [date, platform, dau_count].
+
+```
+select
+ date(created_at),
+ platform,
+ count(distinct user_id) as dau
+from gameplays
+group by 1, 2
+order by 1, 2;
+```
+
+***
+## Common Metrics - 6
+
+The next KPI we'll look at is daily ARPPU - Average Revenue Per Purchasing User. This metric shows if the average amount of money spent by purchasers is going up over time.
+
+Daily ARPPU is defined as the sum of revenue divided by the number of purchasers per day.
+
+To get the daily ARPPU, we need to divide the daily revenue by the number of purchasers:
+```
+select
+ date(created_at),
+ round(sum(price) / count(distinct user_id), 2) as arppu
+from purchases
+where refunded_at is null
+group by 1
+order by 1;
+```
+
+***
+## Common Metrics - 7
+
+The more popular cousin to daily ARPPU is daily ARPU, Average Revenue Per User. ARPU measures the average amount of money we're getting across all players whether or not they've purchased.
+
+***
+## Common Metrics - 8
+
+Daily ARPU is defined as revenue divided by the number of players, per-day. To get that, we need to calculate the daily revenue and daily active users separately, and then join them on their dates.
+
+One way to easily create and organize temporary results in a query is with CTEs, Common Table Expressions, also known as with clauses. The with clauses make it easy to define and use reults in a more organized way than subqueries.
+
+```
+with {subquery_name} as (
+ {subquery_body}
+)
+select ...
+from {subquery_name}
+where ...
+```
+
+```
+with daily_revenue as (
+ select
+  date(created_at) as dt,
+  round(sum(price), 2) as rev
+ from purchases
+ where refunded_at is null
+ group by 1
+)
+select * from daily revenue order by dt;
+```
+
+***
+## Common Metrics - 9
 
