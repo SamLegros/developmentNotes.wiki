@@ -193,3 +193,45 @@ Reorder rate is the ratio of the total number of orders to the number of people 
 
 ***
 ## Common Metrics - 1
+
+KPIs - Key Performance Indicators (daily revenue, daily active users, ARPU[average revenue per user], and retention)
+
+Select from purchases table:
+```
+select *
+from purchases
+order by id
+limit 10;
+```
+
+***
+## Common Metrics - 2
+
+Daily revenue is simply the sum of money made per day. To get close to daily revenue, we calculate the daily sum of the prices in the purchases table.
+
+```
+select
+ date(created_at)
+ round(sum(price), 2)
+from purchases
+group by 1
+order by 1;
+```
+
+***
+## Common Metrics - 3
+
+Exclude refunds:
+```
+select
+ date(created_at),
+ round(sum(price), 2) as daily_rev
+from purchases
+where refunded_at is not null
+group by 1
+order by 1;
+```
+
+***
+## Common Metrics - 4
+
