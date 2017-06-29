@@ -219,7 +219,7 @@ Also known as a numbered-style list.
 ***
 ## Create a Text Field
 
-Input elements are self closing: `<input type="text>"`
+Input elements are self closing: `<input type="text">`
 
 ***
 ## Add Placeholder Text to a Text Field
