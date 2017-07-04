@@ -19,6 +19,7 @@
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Object-Oriented-and-Functional-Programming">Object Oriented and Functional Programming</a></li>
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Basic-Algorithm-Scripting">Basic Algorithm Scripting</a></li>
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-JSON-APIs-and-Ajax">JSON APIs and Ajax</a></li>
+<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5BFree-Code-Camp%5D-Intermediate-Algorithm-Scripting">Intermediate Algorithm Scripting</a></li>
 </ul><!-- End of tertiary ul -->
 
 <li><a href="#"><b>Back End Development Certification</b></a></li>
