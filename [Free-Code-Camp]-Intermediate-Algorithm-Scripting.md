@@ -221,3 +221,54 @@ uniteUnique([1, 3, 2], [5, 2, 1, 4], [2, 1]); // returns [1, 3, 2, 5, 4]
 ## Convert HTML Entities
 
 Convert the characters &, <, >, " (double quote), and ' (apostrophe), in a string to their corresponding HTML entities.
+
+```
+function convertHTML(str) {
+ var temp = str.split("");
+  
+ for (var i = 0; i < temp.length; i++) {
+   switch (temp[i]) {
+     case "<":
+       temp[i] = "&lt;";
+       break;
+     case "&": 
+       temp[i] = "&amp;";
+       break;
+     case ">": 
+       temp[i] = "&gt;";
+       break;
+     case '"': 
+       temp[i] = "&quot;";
+       break;
+     case "'": 
+       temp[i] = "&apos;";
+       break;
+   }
+ }
+ temp = temp.join("");
+ return temp;
+}
+```
+
+***
+## Spinal Tap Case
+
+Convert a string to spinal case. Spinal case is all-lowercase-words-joined-by-dashes.
+
+```
+function spinalCase(str) {
+ var regex = /\s+|_+/g;
+ str = str.replace(/([a-z])([A-Z])/g, "$1 $2");
+ return str.replace(regex, "-").toLowerCase();
+}
+```
+
+***
+## Sum All Odd Fibonacci Numbers
+
+Given a positive integer num, return the sum of all odd Fibonacci numbers that are less than or equal to the num.
+
+The first two numbers in the Fibonacci sequence are 1 and 1. Every additional number in the sequence is the sum of the two previous numbers. The first six numbers of the Fibonacci sequence are 1, 1, 2, 3, 5 and 8.
+
+For example, sumFibs(10) should return 10 because all odd Fibonacci numbers less than 10 are 1, 1, 3 and 5.
+
