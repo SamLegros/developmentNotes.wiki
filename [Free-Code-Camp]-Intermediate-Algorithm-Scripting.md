@@ -332,3 +332,54 @@ Find the smallest common multiple of the provided parameters that can be evenly 
 The range will be an array of two numbers that will not necessarily be in numerical order.
 
 Example, for 1 and 3 - find the smallest common multiple of both 1 and 3 that is evenly divisible by all numbers between 1 and 3.
+
+```
+function smallestCommons(arr) {
+var range = [];
+ for (var i = Math.max(arr[0], arr[1]); i >= Math.min(arr[0], arr[1]); i--) {
+   range.push(i);
+ }
+ 
+ var lcm = range[0];
+ for (i = 1; i < range.length; i++) {
+   var GCD = gcd(lcm, range[i]);
+   lcm = (lcm * range[i]) / GCD;
+ }
+ return lcm;
+
+ function gcd(x, y) {
+   if (y === 0) {
+     return x;
+   } else {
+     
+     return gcd(y, x%y);
+   }
+ }
+}
+```
+
+***
+## Finders Keepers
+
+Create a function that looks through an array (first argument) and returns the first element in the array that passes a truth test (second argument).
+
+```
+function findElement(arr, func) {
+ var num;
+ 
+ for (var i = 0; i < arr.length; i++) {
+   if (func(arr[i])) {
+     num = arr[i];
+     return num;
+   }
+ }
+ return num;
+}
+
+findElement([1, 2, 3, 4], function(num){
+ return num % 2 === 0;
+}); // returns 8
+```
+
+***
+## 
