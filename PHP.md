@@ -1,11 +1,11 @@
-## Introduction to PHP - 1
+## Introduction to PHP - PHP in Action
 
 PHP is a programming language that can do all sorts of things: evaluate form data sent from a browser, build custom web content to serve the browser, talk to a database, and even send and receive cookies (little packets of data that your browser uses to remember things, like if you are logged into a website.
 
 A lot of PHP is actually regular old HTML. The PHP code is written in the `<?php` and `?>`.
 
 ***
-## Introduction to PHP - 2
+## Introduction to PHP - Why Learn PHP?
 
 You might say that you can do all this in JavaScript, which is true, but JavaScript's knowlege can be limited.
 
@@ -14,7 +14,7 @@ JavaScript generally runs in the browser, or client. This means it only really k
 PHP runs on the same computer as the website you're visiting, which is known as the server. This means that it has access to all the information and files on that machine, which allows it to construct custom HTML pages to send to your browser, handle cookies, and run tasks or perform calculations with data from that website.
 
 ***
-## Introduction to PHP - 3
+## Introduction to PHP - PHP and HTML
 
 PHP code can be written right into your HTML, like this:
 
@@ -31,10 +31,100 @@ PHP code can be written right into your HTML, like this:
 The PHP code inside the `<?php` and `?>` delimiter. Here we use the function echo to output "I'm learning PHP!". We also end the line with a semicolon.
 
 ***
-## Introduction to PHP - 4
+## Introduction to PHP - PHP Files
 
 You might have noticed that our main file is now index.php instead of index.html. This is important! It tells the PHP interpreter that there's PHP code in the file to evaluate.
 
 ***
-## Introduction to PHP - 5
+## Introduction to PHP - Echo
+
+The echo function outputs strings. If you type:
+```
+<?php
+ echo "Hello!";
+?>
+```
+
+PHP will output Hello!. Make sure to end the line of code with a semicolon.
+
+***
+## Introduction to PHP - Strings
+
+A string is a word or phrase between quotes, like so: `"Hello, world!"`.
+
+You can type a string all at once, like this:
+```
+<?php
+ echo "Hello, world!";
+?>
+```
+
+Or use the concatenation operator, which glues several strings together:
+```
+<?php
+ echo "Hello," . " " . "world" . "!";
+?>
+```
+
+The concatenation operator is just a dot (.). If you are coming to PHP from JavaScript, the dot does the same thing for strings that + does in JavaScript.
+
+***
+## Introduction to PHP - Arithmetic
+
+In addition to outputting strings, PHP can also do math:
+```
+<?php
+ echo 5 * 7;
+?>
+```
+
+Here we use the echo to multiply 5 and 7, and we end our line of code with a semicolon. PHP will output 35.
+
+***
+## Introduction to PHP - Variables
+
+To do more complex coding, we need a way to "save" these values. We can do this using variables. A variable can store a string or a number, and gives it a specific case-sensitive name.
+- `$myName = "Sam";`
+- `$myAge = 23;`
+
+All variable names in PHP start with a dollar sign ($).
+
+***
+## Introduction to PHP - Semicolons
+
+Lines of PHP code end in semicolons (;). PHP requires semicolons at the end of each statement, which is the shorted unit of standalone code. For example, `echo "Hello!";` or `2 + 2;`
+
+You can think of a statement as a complete PHP thought. 19 + or echo aren't complete thoughts, so you wouldn't put semicolons at the end of them.
+
+***
+## Introduction to PHP - Comments
+
+Just like we sometimes put comments in our CSS `using /* this syntax */` or in our HTML `<!-- this syntax -->`, we can also put comments in our PHP code. We do that using two forward slashes `//`, like so:
+```
+<php
+ echo "I get printed";
+ // I don't, I'm a comment.
+?>
+```
+
+***
+## Introduction to PHP - Creating a Variable
+
+`$myName = "Sam";`
+
+***
+## Introduction to PHP - Let the Machine Do the Math
+
+`$myAge = 23;`
+
+***
+## Introduction to PHP - Echo it!
+
+```
+echo $myName;
+echo $myAge;
+```
+
+***
+## Conditionals and Control Flow - Comparisons
 
