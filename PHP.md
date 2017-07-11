@@ -276,4 +276,31 @@ You can add any type of information to an array, and you do it in much the same 
 You must always remember, however, that each item in an array must be separated by a comma: , .
 
 ***
-## Arrays - 
+## Arrays - Creating Your First Array
+
+`$friends = array("Katlynn", "Murphy", "Frank");`
+
+***
+## Arrays - Access by Offset with [ ]
+
+Each item in an array is numbered starting from 0. For example, when we create an array:
+```
+<?php
+ $myArray = array("do", "re", "mi");
+?>
+```
+
+Each item is numbered starting from 0. The item "do" is in position 0, and the item "re" is in position 1, and so on. Therefore, we can access a particular item of the array using its position, like this:
+```
+<?php
+ $myArray = array("do", "re", "mi");
+ echo $myArray[0]; // outputs "do"
+?>
+```
+
+First we create an array named $myArray.
+
+Then we use echo to output the first item in $myArray. Since items are numbered starting from 0, "do" is at position 0.
+
+***
+## Arrays - Access by Offset with { }
