@@ -129,12 +129,12 @@ echo $myAge;
 ## Conditionals and Control Flow - Comparisons
 
 List of comparison operators:
-- > Greater than
-- < Less than
-- <= Less than or equal to
-- >= Greater than or equal to
-- == Equal to
-- != Not equal to
+- [>] Greater than
+- [<] Less than
+- [<=] Less than or equal to
+- [>=] Greater than or equal to
+- [==] Equal to
+- [!=] Not equal to
 
 ***
 ## Conditionals and Control Flow - If Statements
@@ -253,6 +253,6 @@ The second switch is called alternative syntax. It exists to provide syntactic s
 There is no difference when using either the curly brace syntax (first example) or alternative syntax (second example), it only provides readability, thus it's usually used when mixing HTML and PHP code in the same file.
 
 ***
-## Control Flow: Switch
+## Control Flow: Switch - All On Your Own!
 
 No new code.
