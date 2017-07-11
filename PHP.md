@@ -128,3 +128,48 @@ echo $myAge;
 ***
 ## Conditionals and Control Flow - Comparisons
 
+List of comparison operators:
+- > Greater than
+- < Less than
+- <= Less than or equal to
+- >= Greater than or equal to
+- == Equal to
+- != Not equal to
+
+***
+## Conditionals and Control Flow - If Statements
+
+An if statement is made up of the if keyword, a condition like we've seen before, and a pair of curly braces {}. If the answer to the condition is yes, the code inside the curly braces will run.
+
+```
+<?php
+ $age = 17;
+ if ($age > 16) {
+  echo "You can drive!";
+ }
+?>
+```
+
+***
+## Conditionals and Control Flow - Adding an Else
+
+In addition to doing something when the condition is true, we can do something else if the condition is false. We can do this using an if / else statement:
+```
+<?php
+ $name = "Sam";
+ if ($name == "Simon") {
+  print "I know you!";
+ } else {
+  print "Who are you?";
+ }
+?>
+```
+
+Just like before, if the condition is true, then only the code inside the pair of curly will run. Otherwise, the condition is false, so only the code inside the second pair of curly braces after the else keybord will run.
+
+In the example above the condition `$name == "Simon"` evaluates to false since $name is Sam. Since the condition is false, only the code inside the curly braces after the else keywords runs, and prints out Who are you?
+
+***
+## Conditionals and Control Flow - All Together Now!
+
+No new code.
