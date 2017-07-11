@@ -256,3 +256,24 @@ There is no difference when using either the curly brace syntax (first example) 
 ## Control Flow: Switch - All On Your Own!
 
 No new code.
+
+***
+## Arrays - What's an Array?
+
+An array is a list of items, a bit like a shopping list. It allows you to store more than one item in only one variable.
+
+`$array = array("Egg", "Tomato", "Beans");`
+
+***
+## Arrays - Array Syntax
+
+Arrays start the same way as variables, with the $ sign, and then a name, followed by = .
+
+However, this is when things start to get different. When declaring an array, we have to use array(). This tells PHP that $array is an array and not something else, such as a regular old variable.
+
+You can add any type of information to an array, and you do it in much the same way as when declaring variables. Use "" when adding strings, and just enter the number when adding integers.
+
+You must always remember, however, that each item in an array must be separated by a comma: , .
+
+***
+## Arrays - 
