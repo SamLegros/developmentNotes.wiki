@@ -173,3 +173,86 @@ In the example above the condition `$name == "Simon"` evaluates to false since $
 ## Conditionals and Control Flow - All Together Now!
 
 No new code.
+
+***
+## Control Flow: Switch - Glance at the Past!
+
+No new code.
+
+***
+## Control Flow: Switch - Dipping Your Toe into Switch statements
+
+A switch statement comes in handy when you have a series of if/elseif/else statements with multiple expressions that depend on the same value. The switch statement also provides a bit of efficiency and readability. Switches work like if statements, if a condition is true, it executes a block of code.
+
+```
+switch ($myNum) {
+ case 0:
+  echo "The value is 0";
+  break;
+ case 1:
+  echo "The value is 1";
+  break;
+ case 2:
+  echo "The value is 2";
+  break;
+ default:
+  echo "The value isn't 0, 1, or 2";
+}
+```
+
+***
+## Control Flow: Switch - Switch Syntax
+
+A switch statement is made up of the switch keyword, a variable to check, and a pair of curly braces {}.
+
+Then we have a case block for each comparison. For example, `case 1: echo "The value is 1"; break;` checks whether  $myNum is equal to 1. If yes, it echos "The value is 1", and uses break to exit the switch statement.
+
+Otherwise, the next case block runs.
+
+If all cases return false, the default case gets executed.
+
+***
+## Control Flow: Switch - Multiple Cases. Falling through!
+
+You sometimes want to make multiple expressions, all of which have the same result. Consider the follow if statement:
+```
+if ($i == 1 || $i == 2 || $i == 3) {
+ echo "$i is somewhere between 1 and 3.";
+}
+```
+
+With a switch statement, you can do this by adding cases right after another without a break. This is called falling through. The follow code works exactly like the above if statement.
+
+```
+case 1:
+case 2:
+case 3:
+ echo "$i is somewhere between 1 and 3";
+ break;
+```
+
+***
+## Control Flow: Switch - Using "Endswitch". Syntactic Sugar!
+
+There are two ways of creating a switch:
+```
+switch ($i) {
+
+}
+```
+
+and
+```
+switch ($i):
+
+endswitch;
+```
+
+The second switch is called alternative syntax. It exists to provide syntactic sugar (syntax within a programming language that is designed to make things easier to read or to express).
+
+There is no difference when using either the curly brace syntax (first example) or alternative syntax (second example), it only provides readability, thus it's usually used when mixing HTML and PHP code in the same file.
+
+***
+## Control Flow: Switch
+
+No new code.
