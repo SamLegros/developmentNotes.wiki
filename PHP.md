@@ -304,3 +304,50 @@ Then we use echo to output the first item in $myArray. Since items are numbered 
 
 ***
 ## Arrays - Access by Offset with { }
+
+PHP is a very flexible language. When accessing arrays by offset, you can actually use two different types of syntax: the [] syntax we've covered, or you can use curly braces {}. You can use the curly braces just like you use the square brackets:
+```
+<?php
+ $myArray = array("do", "re", "mi");
+ print $myArray{2}; // prints "mi"
+?>
+```
+
+Both forms are equivalent, and using one or the other is totally up to you!
+
+***
+## Arrays - Modifying Array Elements
+
+An item in an array can be changed by specifying its position and providing a new value, like this:
+```
+<?php
+ $myArray = array("red", "blue", "yellow");
+ echo $myArray[1]; // outputs "blue"
+ $myArray[1] = "green";
+ echo $myArray[1]; // outputs "green"
+?>
+```
+
+First we create a new array $myArray with a list of colours.
+
+Then we output the item at position 1. Since items are numbered starting from 0, "blue" is at position 1.
+
+Next we change the item at position 1 to "green".
+
+Now when we output the item at position 1, we get "green".
+
+***
+## Arrays - Deleting Array Elements
+
+Finally, you can remove elements using unset:
+```
+<?php
+ $array = array("red", "blue", "green");
+ unset($array[2]);
+?>
+```
+
+You can even delete the whole array: `unset($array);`
+
+***
+## 
