@@ -350,4 +350,108 @@ Finally, you can remove elements using unset:
 You can even delete the whole array: `unset($array);`
 
 ***
+## For Loops in PHP - What's a Loop?
+
+Programming can be tough work, and sometimes it's made tougher by having to do the same code over and over. Let's say we want to echo a list of leap years in the editor. You might think we'd have to type:
+```
+<?php
+ echo 2004;
+ echo 2008;
+ echo 2012;
+ // and so on...
+?>
+```
+
+But there's a better way! A loop is a useful bit of code that repeats a series of instructions for you. For instance, instead of typing echo many times like we did above, we can simply use this code:
+```
+<?php
+ for ($leap = 2004; $leap < 2050; $leap = $leap + 4) {
+  echo "<p>$leap</p>;
+ }
+?>
+```
+
+***
+## For Loops in PHP - 'For' Loop Syntax
+
+Here's an example that just echo's the numbers 0 to 9:
+```
+<?php
+ for ($i = 0; $i < 10; $i++) {
+  echo $i;
+ }
+// echo's 0123456789
+?>
+```
+
+A for loop starts with the for keyword. This tells PHP to get ready to loop!
+
+Next comes a set of parentheses (). Inside the parentheses, we tell PHP three things, separated by semicolons ; : where to start the loop, where to end the loop, and what to do to get to the next iteration of the loop (for instance, count up by one).
+
+After the part in parentheses, the part in curly braces {} tells PHP what code to run for each iteration of the loop.
+
+So the above example says: "Start looping with $i and 0, stop the loop before $i gets to 10, count up by 1 each time, and for each iteration, echo the current value of $i.
+
+$i++ is shorthand for $i = $i + 1;
+
+***
+## For Loops in PHP - Writing Your First 'For' Loop
+
+Write a for loop that counts up by 10, all the way to 100. Inside the for loop, echo the current value of $i, just like in the examples above.
+
+```
+<?php
+ for ($i = 10; $i < 110; $i = $i + 10) {
+  echo $i;
+ }
+?>
+```
+
+***
+## For Loops in PHP - When to Use 'For'
+
+For loops are great for running the same code over and over, especially when you know ahead of time how many times you'll need to loop.
+
+There are other kinds, such as while and do/while loops, that we can use when we don't know ahead of time how many times we'll need to loop.
+
+There's also a special kind of loop called a foreach loop that we can use to update or print out every element in a list - for example, an array.
+
+***
+## For Loops in PHP - Loops + Arrays = ForEach
+
+The foreach loop is used to iterate over each element of an object - which makes it perfect for use with arrays.
+
+You can think of foreach as jumping from element to element in the array and running the code between {}s for each of those elements.
+
+```
+$langs = array("JavaScript", "HTML/CSS", "PHP", "Python", "Ruby");
+foreach ($langs as $lang) {
+ echo "<li>$lang</li>";
+}
+```
+
+See how the $lang variable takes on the value of each of the elements in $langs, one by one, then echos that element to the page.
+
+***
+## For Loops in PHP - Practicing with ForEach
+
+Let's walk through the foreach syntax step-by-step. First, here's a foreach loop that iterates over an array and prints out each element it finds:
+```
+<?php
+ $numbers = array(1, 2, 3);
+ foreach ($numbers as $item) {
+  echo $item;
+ }
+?>
+```
+
+First, we create our array using the array() syntax.
+
+Next, we use the foreach keyword to start the loop, followed by parentheses. This is very similar to what we've done with for loops.
+
+Between the parentheses, we use the $numbers as $item syntax to tell PHP: For each thing in $numbers, assign that thing temporarily to the variable $item. We dont have to use the name $item - just as with for loops, we can call our temporary variable anything we want.
+
+Finally, we put the code we want to execute between the curly braces. In this case, we just echo each element in turn.
+
+***
 ## 
