@@ -543,3 +543,56 @@ No new code.
 ***
 ## Functions, Part I - Introducing Functions
 
+Functions are reusable pieces of code that you can use throughout an application, saving you lots of copying and pasting. 
+
+strlen() is one of the most common String functions in PHP. You pass it a string, or variable containing a string, and it returns the number of characters in that string. An example might be:
+```
+<?php
+ $length = strlen("Sam");
+ print $length;
+?>
+```
+
+***
+## Functions, Part I - String Functions I
+
+Another very common string function is substr(). This function allows you to return a substring (piece of) your string.
+
+You pass this function the string you want to get a substring of, the character in your string to start at, and how many characters you want after your starting point. An example might be:
+```
+$myName = "Sam";
+$partial = substr($myName, 0, 2);
+print $partial; // prints "Sa"
+```
+
+Note: The second parameter (starting character) is based on a zero-indexed array (the first character in your string is number 0, not number 1).
+
+Two other very useful string functions are strtoupper() and strtolower(), which make your entire string UPPERCASE or lowercase. Here is an example of each:
+```
+$myName = "Sam";
+$upperCase = strtoupper($myName);
+print $upperCase; // prints "SAM"
+
+$lowerCase = strtolower($myName);
+print $lowerCase; // prints "sam"
+```
+
+You can also call these functions on a string directly, like so: `print strtolower("Sam");`
+
+***
+## Functions, Part I - String Functions II
+
+strpos() finds the position of the first occurrence of a substring in a string: `strpos("sam", "s"); // 0`
+
+These parameters passed to strpos() are the haystack and the needle. The function tries to find the needle in the haystack.
+
+It returns either the index of the first character, or false is the needle cannot be found:
+```
+if (strpos("david", "h") === false) {
+ print "Sorry, no 'h' in 'david'"; // print the sorry message
+}
+```
+
+***
+## Functions, Part I - Math Functions I
+
