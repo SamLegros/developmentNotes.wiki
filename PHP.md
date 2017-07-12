@@ -454,4 +454,91 @@ Between the parentheses, we use the $numbers as $item syntax to tell PHP: For ea
 Finally, we put the code we want to execute between the curly braces. In this case, we just echo each element in turn.
 
 ***
+## For Loops in PHP - All On Your Own!
+
+No new code.
+
+***
+## While Loops in PHP - Looping the Loop
+
+A loop is a structure that tells a computer to execute a set of statements multiple times. If you have a process that you want repeated hundreds of times, it pays to put it in a loop for you don't need to write hundreds of lines of code.
+
+A for loop can allow for a set number of loop iterations. But what about a situation where (due to randomness, perhaps) you don't know how many times the loop should repeat? In that case, you can use a while loop.
+
+A while loop will execute as long as a certain condition is true.
+
+***
+## While Loops in PHP - While Loop Syntax
+
+The while loop uses this syntax:
+```
+while(condition is true) {
+ // looped statements go here
+}
+```
+
+Where the statements inside the curly braces { and } are executed as long as the condition is evaluated as true.
+
+It is important when writing loops to make sure that the loop will exit at some point. This loop:
+```
+while (2 > 1) {
+ // code
+}
+```
+
+Will never exit and is an example of an infinite loop. Avoid infinite loops like the plague!
+
+***
+## While Loops in PHP - Your First While Loop
+
+No new code.
+
+***
+## While Loops in PHP - Using Endwhile
+
+PHP offers the following alternative syntax for while loops:
+```
+while(cond):
+ // looped statements go here
+endwhile;
+```
+
+Note the colon after the end parentheses and the semicolon after the endwhile statement.
+
+When they are embedded in HTML, loops that use this endwhile syntax can be more readable than the equivalent syntax involving curly braces.
+
+***
+## While Loops in PHP - How Do You Do-While?
+
+You may have noticed that a while loop checks the loop condition before each iteration of the code inside. A logical alternative is to check the condition after each iteration before looping back. A do/while loop does just that. One consequence of this difference is that the code inside a while loop can be bypassed entirely whereas the code inside a do/while loop will execute at least once.
+
+This means that the loop condition can depend exclusively on the code within the loop's body.
+
+***
+## While Loops in PHP - Completing the Loop
+
+This do/while loop only runs once and then exits:
+```
+<?php
+ $i = 0;
+ do {
+  echo $i;
+ } while ($i > 0);
+?>
+```
+
+This do/while loop only runs once and then exits.
+
+First we set $i equal to 0.
+
+Second, the loop runs once and outputs $i, which is 0.
+
+Then the condition while ($i > 0) is checked. Since $i is not greater than 0, the condition evaluates to false, and the do/while loop stops.
+
+***
+## While Loops in PHP - All On Your Own!
+
+No new code.
+
+***
 ## 
