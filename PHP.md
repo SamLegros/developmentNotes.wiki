@@ -676,10 +676,21 @@ Lastly, we use join(glue, array) so we can easily print out the representations 
 ***
 ## Functions, Part I - Show What You Know!
 
-No new code.
+Make a list of friends and faily and have a lottery. We will "spin the wheel" and randomly select one from the list, and because winning is a big deal, display the winner in ALL CAPS:
+```
+<?php
+ $myArray = array();
+ array_push($myArray, "Sam");
+ array_push($myArray, "Katlynn");
+ array_push($myArray, "Catherine");
+ array_push($myArray, "Ed");
+ array_push($myArray, "LeeAnn");
+ sort($myArray);
+ $myArrayCount = count($myArray);
+ $nameRandom = rand(0, $myArrayCount-1);
+ print strtoupper($myArray[$nameRandom]);
+?>
+```
 
-$myArray = array("Sam", "Katlynn", "Catherine", "Ed", "LeeAnn");
-sort($myArray);
-$myArrayCount = count($myArray);
-$nameRandom = rand(0, $myArrayCount-1);
-print $myArray[$nameRandom];
+***
+## 
