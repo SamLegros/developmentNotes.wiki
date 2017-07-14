@@ -596,3 +596,90 @@ if (strpos("david", "h") === false) {
 ***
 ## Functions, Part I - Math Functions I
 
+The most common Math function you'll use is round(). This function rounds floating point numbers (numbers with decimal points in them) up or down.
+
+You can use round() to round your number to an integer, or to round off complex floating point numbers to a specific number of decimal places. This is accomplished by passing a second, optional parameter to round(), telling it how many decimal places you want the number rounded to.
+
+```
+// round pi down from 3.141592654...
+$round = round(M_PI);
+print $round; // prints 3
+
+// This time, round pi to 4 decimal places
+$round_decimal = round(M_PI, 4);
+print $round_decimal; // prints 3.1416
+```
+
+Note: M_PI is a PHP constant that is equal to pi.
+
+***
+## Functions, Part I - Math Functions II
+
+A very common and useful function is rand(). This function returns a random number between two numbers. Optionally, you can provide your min and max numbers as parameters, like this:
+```
+// prints a number between 0 and 32767
+print rand();
+
+// prints a number between 1 and 10
+print rand(1, 10);
+```
+
+A snippet of code that prints a random character from my name:
+```
+$name = "Sam";
+$nameRandom = rand(0, (strlen($name) - 1));
+$result = substr($name, $nameRandom, 1);
+print $result;
+```
+
+***
+## Functions, Part I - Array Functions I
+
+Arrays are a very common thing to use in programming. In fact, array() is actually a function!
+
+Aside from the array() function itself, array_push() is arguably the most common and useful function for manipulating arrays.
+
+array_push() takes two arguments: an array, and an element to add to the end of that array.
+
+Another cool array function is count(). Passing an array to count() will return the number of elements in that array.
+
+```
+$myArray = array();
+array_push($myArray, "Sam");
+array_push($myArray, "Katlynn");
+array_push($myArray, "Murphy");
+array_push($myArray, "Frank");
+array_push($myArray, "Beans");
+print count($myArray);
+```
+
+***
+## Functions, Part I - Array Functions II
+
+Another common thing to do with array is sort them. Handily enough, PHP has a sort() function for just such an occasion!
+
+```
+$array = array(5, 3, 7, 1);
+sort($array);
+print join(", ", $array); // prints "1, 3, 5, 7"
+```
+
+PHP also has the opposite function: rsort();
+```
+$array = array(5, 3, 7, 1);
+rsort($array);
+print join(":", $array); // prints "7:5:3:1"
+```
+
+Lastly, we use join(glue, array) so we can easily print out the representations of our sorted arrays. We use a comma , or colon : as the glue.
+
+***
+## Functions, Part I - Show What You Know!
+
+No new code.
+
+$myArray = array("Sam", "Katlynn", "Catherine", "Ed", "LeeAnn");
+sort($myArray);
+$myArrayCount = count($myArray);
+$nameRandom = rand(0, $myArrayCount-1);
+print $myArray[$nameRandom];
