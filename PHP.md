@@ -693,4 +693,80 @@ Make a list of friends and faily and have a lottery. We will "spin the wheel" an
 ```
 
 ***
-## 
+## Functions, Part II - Function Refresher
+
+No new code.
+
+***
+## Functions, Part II - Function Syntax
+
+The typical structure of a function is as follows:
+```
+function name(parameters) {
+ statement;
+}
+```
+
+The keyword function indicates that the code following it will be a user-defined function.
+
+name indicates the name of a function, which is case insensitive. The name of a function can contain numbers, letters, underscores or dashes.
+
+The arguments, or parameters, will be the optional input a function uses to perform calculations.
+
+And of course, the statements themselves will be the code the function executes when it is called.
+
+***
+## Functions, Part II - Your First Function
+
+```
+function displayName() {
+ echo "Sam";
+}
+```
+
+***
+## Functions, Part II - Calling Your Function
+
+Defining our function makes it available for us to use, but aren't using it until we call it. To call a function, simply type the name of the function followed by the parameters: `displayName();`
+
+***
+## Functions, Part II - The Return Keyword
+
+Instead of printing something to the screen, what if you want to make it the value that the function outputs so it can be used elsewhere in your program? In PHP, the return keyword does just that. It returns to us a value that we can work with. The difference between this and echo or print is that it doesn't actually display the value.
+
+Think of it like a calculator solving a mathematical problem that takes several steps to complete. The value from each step is computer, but we don't see the result until we get the final answer. In other words, each value is returned and the final answer is echoed on screen for us.
+
+```
+function returnName() {
+ return "Sam";
+}
+```
+
+***
+## Functions, Part II - Parameters and Arguments
+
+Functions wouldn't be nearly as useful if they weren't able to take in some input. This is where parameters or arguments come in. These are the variables or inputs that a function uses to perform calculations.
+
+```
+function squareValue($number) {
+ echo $number * $number;
+}
+$n = 6;
+squareValue($n); // echos 36
+```
+
+The function squareValue, above, takes one parameter, which it multiplies by itself and then echos the result. The names of the parameters themselves are used internally within the function, so they should be named something helpful.
+
+You can also use multiple parameters as long as they are separated by commas.
+
+```
+function greetings($name) {
+ echo "Greetings, " . $name . "!";
+}
+greetings("Sam");
+```
+
+***
+## Functions, Part II - Practice Makes Perfect
+
+No new code.
