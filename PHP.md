@@ -778,3 +778,57 @@ aboutMe("Katlynn", 22);
 
 ***
 ## Objects in PHP - What's Object-Oriented Programming?
+
+PHP is an object-oriented programming language, which means that you can create objects, which can contain variables and functions.
+
+When talking about objects, you refer to variables belonging to these objects as properties (or attributes or fields), and functions are called methods.
+
+These objects are essential when dealing with PHP, as almost everything is an object: for example, functions or arrays are objects, too! And this shows why we use objects: we can bundle our functions and data in one place, we can create objects easily using classes (object constructors), so we can create lots of instances (objects, which have been constructed via a class), which contain mostly the same data, except some little nuances.
+
+
+***
+## Objects in PHP - Objects in Real Life
+
+How object-oriented programming is used in real life can be shown with a forum as an example:
+
+Every forum user (object) has the same rights: they can log in and write (methods), can contain some settings (properties), but every user has a different name (another property).
+
+Every user is created easily, as you create a new instance of a User class when you sign up. And as we've seen, there are some properties and methods that every instance has in common (such as logging in and writing), and there are some which are unique (such as each user's name).
+
+And without object-oriented programming - OOP for short - this could not be done that easily.
+
+Another example: below, there is a Person class, so every new Person has some properties, like $isAlive or $firstname, and a method greet().
+
+Right now there is only one instance of the Person class: $me.
+
+```
+<?php
+ class Person {
+  // creating some properties (variables tied to an object)
+  public $isAlive = true;
+  public $firstname;
+  public $lastname;
+  public $age;
+
+  // assigning the values
+  public function __construct($firstname, $lastname, $age) {
+   $this->firstname = $firstname;
+   $this->lastname = $lastname;
+   $this->age = $age;
+  }
+
+  // creating a method (function tied to an object)
+  public function greet() {
+   return "Hello, my name is " . $this->firstname . " " . $this->lastname . ". Nice to meet you! :-)";
+  }
+ }
+// creating a new person called "Sam Legros", which is 23 years old
+$me = new Person("Sam", "Legros", 23);
+
+// printing out, what the greet method returns
+echo $me->greet();
+?>
+```
+
+***
+## 
