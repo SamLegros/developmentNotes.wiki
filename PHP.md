@@ -831,4 +831,174 @@ echo $me->greet();
 ```
 
 ***
-## 
+## Objects in PHP - Building Your First Class
+
+The basic class syntax looks like the following:
+```
+class Classname {
+
+}
+```
+
+The class keyword means that you create a new class; the syntax is quite similar to the function syntax.
+
+And you can create new instances of this class using the follow syntax: `$obj1 = new Classname();`
+
+The new keyword means that you create a new object and ensures that your arguments are added as properties, so it initializes the constructor.
+
+***
+## Objects in PHP - Property Panic (1)
+
+Properties are pieces of data bound to an object, and you can imagine an object as a bundle of information and actions.
+
+```
+class Fruit {
+ public $count = 3;
+ public $type;
+}
+
+$apple = new Fruit();
+$apple->type = "apple";
+print $apple->count; // 3
+print $apple->type; // apple
+```
+
+In the example above, we first create a new class called Fruit.
+
+Then we add a property, $count, and set its value to 3.
+
+Next, we add a property, $type, but don't store anything in it yet.
+
+After the class definition, we create new instance of Fruit and store it in $apple.
+
+Then we set the $type property of $apple to the string "apple".
+
+Finally, we print out the two properties of $apple.
+
+***
+## Objects in PHP - Property Panic (2)
+
+We will code a constructor to create different objects. This constructor is also a method.
+
+```
+public function __construct($prop1, $prop2) {
+ $this->prop1 = $prop1;
+ $this->prop2 = $prop2;
+}
+```
+
+You should remember the public keyword and the arrow notation.
+
+You're creating a function bound to a class (a method).
+
+The constructor method has to be called __construct().
+
+Finally, the weird way to assign the values: $this->prop1 = $prop1 means that the value you pass in the __construct() function via the new keyword is assigned to $this, which represents the object you are dealing with, and ->prop1 is the actual property of the object.
+
+By creating a new instance using the new keyword, you actually call this __construct() method, which constructs the object. And that's why we have to pass in some arguments when we create an instance of a class, since this is how the properties get set.
+
+***
+## Objects in PHP - A Method to the Madness
+
+As we've seen, methods - functions bundled to objects - have the following syntax:
+```
+public function functionName($optionalParameter) {
+ // do something
+}
+```
+
+And now we know the __construct() function is a special one, which is called when a new object is created using a new keyword.
+
+Furthermore, we've learnt we have to use the $this keyword, if we want to access some properties in a class.
+
+So if we want a method to return a sentence containing the firstname, we would have to use $this->firstname. As you see, there is no $ when you access a property in a class.
+
+Calling a method is similar to accessing a property, you just have to add the parentheses: `$obj1 = method1();`
+
+```
+<?php
+ class Person {
+  public $isAlive = true;
+  public $firstname;
+  public $lastname;
+  public $age;
+                
+  public function __construct($firstname, $lastname, $age) {
+   $this->firstname = $firstname;
+   $this->lastname = $lastname;
+   $this->age = $age;
+  }
+                
+  public function greet() {
+   return "Hello, my name is " . $this->firstname . " " . $this->lastname . ". Nice to meet you :)";
+  }
+ }
+            
+ $teacher = new Person("boring", "12345", 12345);
+ $student = new Person("Sam", "Legros", 23);
+            
+ echo $teacher->greet();
+ echo $student->greet();
+?>
+```
+
+***
+## Objects in PHP - Putting It All Together, Part I
+
+No new code.
+
+***
+## Objects in PHP - Putting It All Together, Part II
+
+```
+<?php
+ class Dog {
+  public $numLegs = 4;
+  public $name;
+
+  public function __construct($name) {
+   $this->name = $name;
+  }
+
+  public function bark() {
+   return "Woof!";
+  }
+
+  public function greet() {
+   return "Hello! My name is " . $this->name . ". Pleased to meet you!";
+  }
+ }
+
+ $dog1 = new Dog("Barker");
+ $dog2 = new Dog("Amigo");
+
+ echo $dog1->bark();
+ echo $dog2->greet();
+?>
+```
+
+***
+## Objects in PHP - Challenge Time
+
+```
+<?php
+ class Cat {
+  public $isAlive = true;
+  public $numLegs = 4;
+
+  public function __construct() {
+   $this->name = $name;
+  }
+
+  public function meow() {
+   return "meow meow";
+  }
+ }
+
+ $myCat1 = new Cat("CodeCat");
+ echo $myCat1->meow();
+?>
+```
+
+***
+##
