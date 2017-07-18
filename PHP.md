@@ -1195,3 +1195,105 @@ When combined with the scope resolution operator, this lets us access class info
  echo Blogger::say() // echoes "Here are my thoughts!"
 ?>
 ```
+
+***
+## Advanced Arrays - Review of Arrays
+
+Arrays are a useful way to store multiple values, like numbers, strings, and even other arrays: `$myArray = array(1, 2, 3);`
+
+Here we create an array of three numbers. Remember that array positions start from 0, therefore to access the third item in this array, we type: `$myArray[2];`
+
+***
+## Advanced Arrays - Associative Arrays
+
+So far, we have been accessing the values of an array using integers. This is all well and good, but if you want to be more descriptive of your data, you can make use of something called an associative array.
+
+An associative array makes use of (key => value) pairs. Some languages may separate arrays from associative arrays, but PHP treats both the same.
+
+```
+<?php
+ $myArray = array(2012, "blue", 5);
+ $myAssocArray = array("year" => 2012, "color" => "blue", "doors" => 5);
+ echo $myArray[1]; // echoes blue
+ echo $myAssocArray["color"]; // echoes blue
+?>
+```
+
+***
+## Advanced Arrays - Using Arrays as Maps
+
+You can think of an associative array (also called a map) as being the same as a normal array, but instead of using an integer to refer to the value, you use a defined key.
+
+***
+## Advanced Arrays - Accessing Associative Arrays
+
+When accessing the values from either type of array, the only difference is whether you use an integer, or a specified key:
+```
+echo $car[1]; // prints 2012
+echo $assocCar["year"]; // prints 2012
+```
+
+***
+## Advanced Arrays - Iterating Over Associative Arrays
+
+Looping through an associative array is just as easy as looping through a normal array, but you obtain the value from a specified key, not an integer.
+
+If we only need to loop through the values of an array, we can use for. Have a look at the editor to see an example of this being used.
+
+Remember, when using a for loop, calculate the length of the array first.
+
+```
+$pizzaToppings = array("cheese" => "mozzarella", "meat" => "pepperoni", "veggie" => "olives");
+
+$myLength = count($pizzaToppings);
+
+echo "This is how I dress my pizza:<br />";
+
+foreach ($pizzaToppings as $topping=>$addTopping) {
+ echo $topping . ": " . $addTopping . "<br />";
+}
+// This is how I dress my pizza:
+// cheese: mozzarella
+// meat: pepperoni
+// veggie: olives
+```
+
+***
+## Advanced Arrays - Multidimensional Arrays
+
+Not only can you store integers and strings in arrays, you can also store... other arrays! This is called a multidimensional array.
+
+This is just like a normal array with comma-separated values, but you would put comma-separated arrays instead.
+
+$deck is an array that contains 3 rows, each being a playing card. Within each row, is has the name of the card, along with the value.
+
+To retrieve a card, we would first get the row for that card, then get the value we require (either to display the card, or calculate the player's total).
+
+If we access $deck[2], we would get the third row (remember, arrays start from 0 in PHP!).
+
+That will return another array containing 2 values; the first (0) which is a string that has the value "7 of Diamonds", and the second (1) which has an integer that has the value 7.
+
+If we want the "7 of Diamonds" string, we would simply use $deck[2][0];.
+
+```
+<?php
+ $deck = array(array("2 of Diamonds", 2), array("5 of Diamonds", 5), array("7 of Diamonds", 7));
+ echo "You have the " . $deck[2][0] . "!";
+?>
+```
+
+***
+## Advanced Arrays - Putting it All Together
+
+```
+$myArray = array("boyfriend" => "Sam", "girlfriend" => "Katlynn", "dog" => "Murphy");
+
+echo $myArray["girlfriend"] . " is the coolest person ever.";
+
+foreach ($myArray as $individual=>$name) {
+ echo $name . " is the " . $individual . " in the relationship<br />";
+}
+```
+
+
+
