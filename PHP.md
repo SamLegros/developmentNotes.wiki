@@ -1295,5 +1295,5 @@ foreach ($myArray as $individual=>$name) {
 }
 ```
 
-
-
+***
+## [Back to top](https://github.com/SamLegros/developmentnotes/wiki/%5BCodecademy%5D-Learn-SQL#manipulation---1)
