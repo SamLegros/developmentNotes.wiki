@@ -410,4 +410,109 @@ dropElements([1, 2, 3], function(n) {
 ```
 
 ***
-## 
+## Streamroller
+
+Flatten a nested array. You must account for varying levels of nesting.
+
+```
+function steamrollArray(arr) {
+ var flattenedArray = [];
+ var flatten = function(arg) {
+   if (!Array.isArray(arg)) {
+   flattenedArray.push(arg);
+  } else {
+   for (var a in arg) {
+    flatten(arg[a]);
+   }
+  }
+ }
+ arr.forEach(flatten);
+ return flattenedArray;
+}
+```
+
+***
+## Binary Agents
+
+Return an English translated sentence of the passed binary string. The binary string will be space separated.
+
+```
+function binaryAgent(str) {
+ oneString = str.split(' ');
+ twoString = [];
+
+for (i = 0; i < oneString.length; i++) {
+  twoString.push(String.fromCharCode(parseInt(oneString[i], 2)));
+ }
+ return twoString.join('');
+}
+
+binaryAgent("01000001 01110010 01100101 01101110 00100111 01110100 00100000 01100010 01101111 01101110 01100110 01101001 01110010 01100101 01110011 00100000 01100110 01110101 01101110 00100001 00111111"); // returns "Aren't bonfires fun!?"
+```
+
+***
+## Everything Be True
+
+Check is the predicate (second argument) is truthy on all elements of a collection (first argument).
+
+Remember, you can access object properties through either dot notation or [] notation.
+
+```
+function truthCheck(collection, pre) {
+ var myCounter = 0;
+
+ for (var i in collection) {
+  if (collection[i].hasOwnProperty(pre) && Boolean(collection[i][pre])) {
+   myCounter++;
+  }
+ }
+ return myCounter == collection.length;
+}
+```
+
+***
+## Arguments Optional
+
+Create a function that sums two arguments together. If only one argument is provided, then return a function that expects one argument and returns the sum.
+
+For example, addTogether(2, 3) should return 5, and addTogether(2) should return a function.
+
+Calling this returned function with a single argument will then return the sum: `var sumTwoAnd = addTogether(2);`
+
+`sumTwoAnd(3);` returns 5.
+
+If either argument isn't a valid number, return undefined.
+
+```
+function addTogether() {
+  var checkNum = function(num) {
+    if (typeof num !== 'number') {
+      return undefined;
+    } else
+      return num;
+  };
+  if (arguments.length > 1) {
+    var a = checkNum(arguments[0]);
+    var b = checkNum(arguments[1]);
+    if (a === undefined || b === undefined) {
+      return undefined;
+    } else {
+      return a + b;
+    }
+  } else {
+    var c = arguments[0];
+    if (checkNum(c)) {
+      return function(arg2) {
+        if (c === undefined || checkNum(arg2) === undefined) {
+          return undefined;
+        } else {
+          return c + arg2;
+        }
+      };
+    }
+  }
+}
+```
+
+**
+##
