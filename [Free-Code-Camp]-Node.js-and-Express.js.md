@@ -75,6 +75,8 @@ npm can be used as a task runner with its "scripts" property. Almost every modul
 
 First, create a file called `test.js`. For the purposes of this workshop you can leave it blank, but this would be where you'd write your tests (this is npm class, not testing class). The test has to exit without throwing an error, or else the test fails.
 
+Create a new file called 'test.js': `cat > test.js`
+
 Then, edit your `package.json` file to make your scripts section look like this instead:
 ```
 "scripts": {  
