@@ -1,2 +1,2 @@
-## Manage Packages with npm
+## Manage Packages with NPM
 
