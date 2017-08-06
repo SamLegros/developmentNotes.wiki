@@ -88,4 +88,67 @@ Additional info: If you wanted to actually run any tests you'd written in `test.
 The docs for npm's scripts property can be found [here](https://docs.npmjs.com/misc/scripts).
 
 ***
-##
+## Package Niceties
+
+So, we've created a package.json file, but it's missing a few things that people usually expect. If you type `npm install`, you'll see something like this:
+```
+npm WARN package.json %ID% No description  
+npm WARN package.json %ID% No repository field.  
+npm WARN package.json %ID% No README data  
+```
+
+Before we can share this work of art with the world, we need to make it a bit more polished so that people know how to use it.
+
+First, create a README.md file, with a few words in it.
+
+Then, add a "repository" field in your package.json file, with a url where people can access the code.
+
+You can edit your package.json file by hand, or run `npm init` again.
+
+***
+## Publish
+
+What good is a package manager without packages?
+
+Not very good.
+
+Luckily, that is not a problem for npm, because it's very easy for all npm users to publish their modules and share them with the world.
+
+Packages get into the registry by using the `npm publish` command.
+
+Try it now. There's not much to it.
+
+(Make sure you're still in the right project directory, though. If you publish something by mistake, you can remove it, but there's no guarantee that no one saw it in the meantime.)
+
+***
+## Version
+
+Every package in npm has a version number associated with it. As you release updates to your package, these updates get an updated version number.
+
+Version numbers in npm follow a standard called "SemVer". This stands for "Semantic Version".  The specification for this standard can be found [here](http://semver.org).  
+
+The tl;dr version is that for a version like this:  
+
+1.2.3
+^ ^ ^
+| | `-- Patch version. Update for every change.
+| `---- Minor version. Update for API additions.
+`------ Major version. Update for breaking API changes.
+
+npm has a special command called `npm version` which will update your package.json file for you, and also commit the change to git if your project is a git repository. You can learn more at `npm help version`.
+
+Or, if you don't trust the machines, you can open up your package.json file by hand, and put some new numbers in the "version" field.
+
+The npm registry won't let you publish a new release of your package without updating the version number! Ever! So, get used to the idea of bumping the version whenever you want to publish, even if the change is really minor.
+
+Don't worry, there's a lot of integers, we probably won't run out.
+
+***
+## Publish Again
+
+Publishing something once is fine. But healthy packages get published again and again with new and exciting bug fixes.  
+       
+You can't re-use the same version number again, because that's hella confusing for all the robots running the treadmills that power the npm registry. But, now that we changed the version number in the last exercise, you can publish the package again.
+
+***
+## 
