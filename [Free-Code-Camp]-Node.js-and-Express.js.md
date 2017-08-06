@@ -151,4 +151,30 @@ Publishing something once is fine. But healthy packages get published again and 
 You can't re-use the same version number again, because that's hella confusing for all the robots running the treadmills that power the npm registry. But, now that we changed the version number in the last exercise, you can publish the package again.
 
 ***
-## 
+## Dist Tag
+
+Every published package on npm has a `dist-tags` entry on it which maps strings like "latest" to version numbers like "1.2.48".
+
+By default, the "latest" version is what gets installed. When you publish, the version that you publish gets tagged as "latest". This is generally great, because most of the time you publish things when you're ready for users to use them.
+
+However, if you need to publish something, and *not* make it the default version of a package (for example, if it's a security release for a legacy version, or something), then you can manually manage these distribution tags with the `dist-tag` function.
+
+`npm dist-tag add <pkg>@<version> [<tag>]` will add a new tag.
+
+To find out the name of your current package/version type `npm ls`. The first line of the output will be the package and version; e.g. pkg@1.0.1. To add a tag type in the name of the tag.  
+
+`npm dist-tag add pkg@1.0.1 beta`
+
+***
+## Dist Tag Removal
+
+Now that you've added a dist-tag or two, let's clean things up.
+
+The only dist-tag you CAN'T ever remove is "latest". That's because every package installs its "latest" tag by default, so that tag has some special semantics.
+
+You CAN point "latest" to a different version, or delete other tags.  
+
+Let's delete all the tags that we can, and also point "latest" at something other than the most recent release.
+
+`npm dist-tag rm @samlegros/mydirectory beta`
+
