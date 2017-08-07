@@ -10,7 +10,7 @@
 <li><a href="https://www.freecodecamp.com/samlegros" target="_blank"><b>Free Code Camp</b></a></li>
 
 <ul><!-- Free Code Camp ul -->
-<li><a href="#"><b>Front End Development Certification</b></a></li>
+<li><a href="https://www.freecodecamp.org/samlegros/front-end-certification"><b>Front End Development Certification</b></a></li>
 
 <ul><!-- Front End Development Certification ul -->
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-HTML5-and-CSS">HTML5 and CSS</a></li>
