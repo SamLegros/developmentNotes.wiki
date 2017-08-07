@@ -180,3 +180,51 @@ Let's delete all the tags that we can, and also point "latest" at something othe
 
 `npm dist-tag rm @samlegros/mydirectory beta`
 
+`npm dist-tag add @samlegros/mydirectory@1.0.0 latest` (Any version before the latest, that is 1.1.0)
+
+***
+## Outdated
+
+Now that we have some dependencies, and you've learned that your own packages can be updated repeatedly, the obvious question is: What do we do when someone *else* updates *their* package?
+
+The first step is to detect this.  Because of the way that we define our dependencies with a version range, and each release is a unique combination of a name and a version, we can detect compatible releases programmatically with the `npm outdated` command.
+
+***
+## Update
+
+It's fine, of course, to explicitly check for outdated modules, and then run `npm install` to pull them in.
+
+However, if you want to be a bit more lazy about it, there's a special npm command that will UPDATE all of your deps to the max version you allow in your package.json.
+
+`npm update`
+
+***
+## rm
+
+If you have a way to put stuff there, then naturally, you'll one day need a way to delete them.
+
+Enter the `npm rm` command (aka `npm uninstall` if you prefer to type things out long-hand).
+
+Remove all the deps!  But, make sure that you don't keep depending on them.
+
+Just like you can use `--save` on installing packages, you can also use `--save` when removing packages, to also remove them from your package.json file.
+
+`npm rm <pkg>`
+
+You have removed the packages from your node_modules folder, and also updated your package.json file to reflect that you're no longer depending on them.
+
+***
+## Finale
+
+There is SO MUCH MORE that npm can do. Some of the things that we didn't have time to cover in this modest little workshop include:
+
+1. Splitting your app up into multiple modules
+2. Sharing private code with teammates using scoped modules
+3. Other fun npm commands, like `edit` and `bugs` and `explore`!
+
+You can still learn more about all the fun you and npm can have together. It all starts with the thought: "There should be a module that does this..."
+
+Your adventure is awaiting you [here](https://www.npmjs.com/)
+
+***
+## [Back to top]()
