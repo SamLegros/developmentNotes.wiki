@@ -1296,4 +1296,4 @@ foreach ($myArray as $individual=>$name) {
 ```
 
 ***
-## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/PHP#introduction-to-php---php-in-action)
+## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5BCodecademy%5D-PHP#introduction-to-php---php-in-action)
