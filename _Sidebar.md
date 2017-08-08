@@ -27,7 +27,7 @@
 
 <ul><!-- Back End Development Certification ul -->
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Automated-Testing-and-Debugging">Automated Testing and Debugging</a></li>
-<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5BFree-Code-Camp%5D-Manage-Packages-with-NPM">Manage Packages with NPM</a></li>
+<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5BFree-Code-Camp%5D-Manage-Packages-with-NPM-(how-to-npm)">Manage Packages with NPM (how-to-npm)</a></li>
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5BFree-Code-Camp%5D-Node.js-(learnyounode)">Node.js (learnyounode)</a></li>
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BFree-Code-Camp%5D-Git-(Git-it)">Git (Git-it)</a></li>
 </ul><!-- End of Back End Development Certification ul -->
