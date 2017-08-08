@@ -227,4 +227,4 @@ You can still learn more about all the fun you and npm can have together. It all
 Your adventure is awaiting you [here](https://www.npmjs.com/)
 
 ***
-## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5BFree-Code-Camp%5D-Manage-Packages-with-NPM#install-npm)
+## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5BFree-Code-Camp%5D-Manage-Packages-with-NPM-(how-to-npm)#install-npm)
