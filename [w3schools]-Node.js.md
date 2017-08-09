@@ -1,6 +1,6 @@
 ## Node.js Home
 
-Learning by examples
+### Learning by examples
 
 ```
 var http = require('http');
@@ -11,18 +11,34 @@ http.createServer(function (req, res) {
 }).listen(8080);
 ```
 
+### Examples Running in the Command Line Interface
+
+In this tutorial there will be some examples that are better explained by displaying the result in the command line interface.
+
+When this happens, The "Show Node.js" tool will show the result in a black screen on the right:
+```
+console.log('This example is different!');
+console.log('The result is displayed in the Command Line Interface');
+```
+
+### Node.js Reference
+
 Node.js has a set of built-in [modules](https://www.w3schools.com/nodejs/ref_modules.asp).
+
+### Download Node.js
+
+Download Node.js from the official Node.js [website](https://nodejs.org)
 
 ***
 ## Node.js Intro
 
-What is Node.js?
+### What is Node.js?
 - Is an open source server framework
 - Is free
 - Runs on various platforms (Windows, Linux, Unix, Mac OS X, etc.)
 - Uses JavaScript on the server
 
-Why Node.js?
+### Why Node.js?
 
 Node.js uses asynchronous programming!
 
@@ -43,13 +59,13 @@ Node.js eliminated the waiting, and simple continues with the next request.
 
 Node.js runs single-threaded, non-blocking, asynchronous programming, which is very memory efficient.
 
-What can Node.js do?
+### What can Node.js do?
 - Generate dynamic page content
 - Create, open, read, write, delete, and close files on the server
 - Collect form data
 - Add, delete, modify data in your database
 
-What is a Node.js file?
+### What is a Node.js file?
 - These files contain tasks that will be executed on certain events
 - A typical event is someone trying to access a port on the server
 - These files must be initiated on the server before having any effect
