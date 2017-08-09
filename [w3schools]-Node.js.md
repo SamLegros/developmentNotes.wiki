@@ -1,6 +1,6 @@
 ## Node.js Home
 
-### Learning by examples
+### Learning by Examples
 
 ```
 var http = require('http');
@@ -92,8 +92,54 @@ http.createServer(function (req, res) {
 }).listen(8080);
 ```
 
-Save the file on your computer: C:/Users\YourName\myfirst.js
+Save the file on your computer: `C:/Users\Your Name\myfirst.js`
 
 The code tells the computer to write "Hello World!" if anyone (e.g. a web browser) tries to access your computer on port 8080.
 
 For now, you do not have to understand the code. It will be explained later.
+
+### Command Line Interface
+
+Node.js files must be initiated in the "Command Line Interface" program of your computer.
+
+How to open the command line interface on your computer depends on the operating system. For Windows users, press the start button and look for "Command Prompt", or simply write "cmd" in the search field.
+
+Navigate to the folder that contains the file "myfirst.js", the command line interface window should look something like this: `C:\Users\Your Name>_`
+
+### Initiate the Node.js File
+
+The file you have just created must be initiated by Node.js before any action can take place.
+
+Start your command line interface, write `node myfirst.js` and hit enter: `C:/Users/Your Name>node myfirst.js`
+
+Now, your computer works as a server!
+
+If anyone tries to access your computer on port 8080, they will get a "Hello World!" message in return!
+
+Start your internet browser, and type in the address: http://localhost:8080
+
+***
+## Node.js Modules
+
+### What is a Module in Node.js
+
+Consider modules to be the same as JavaScript libraries.
+
+A set of functions you want to include in your application.
+
+### Built-in Modules
+
+Node.js has a set of built-in modules which you can use without any further installation.
+
+Look at our [Built-in Modules](https://www.w3schools.com/nodejs/ref_modules.asp) Reference for a complete list of modules.
+
+### Include Modules
+
+To include a module, use the require() function with the name of the module: `var http = require('http');`
+
+Now your application has access to the HTTP module, and is able to create a server:
+```
+http.createServer(function (req, res) {
+ res.writeHead(200, {'Content-Type', 'text/html'});
+}
+```
