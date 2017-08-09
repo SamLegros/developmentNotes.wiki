@@ -279,4 +279,5 @@ For example, let's say I want to use EJS templating and LESS for CSS. My app is 
 It'll generate a bunch of files and then tell you to go into that directory and npm install. If you do that, you'll have a basic app running with node app!
 
 ***
-## 
+## Hello World!
+
