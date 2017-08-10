@@ -38,6 +38,7 @@
 <li><a href="https://www.w3schools.com/" target="_blank"><b>w3schools</b></a></li>
 <ul><!-- w3schools ul -->
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-Node.js-Tutorial">Node.js Tutorial</a></li>
+<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-Node.js-MySQL">Node.js MySQL</a></li>
 </ul><!-- End of w3schools ul -->
 
 </ul><!-- End of Sites ul -->
