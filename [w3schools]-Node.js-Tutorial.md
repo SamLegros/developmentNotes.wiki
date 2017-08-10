@@ -396,7 +396,7 @@ fs.rename('mynewfile1.txt', 'myrenamedfile.txt', function(err) {
 
 ### Upload Files
 
-You can also use Node.js to upload files to your computer (this will be covered later).
+You can also use Node.js to upload files to your computer. See this [section](https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-Node.js-Tutorial#nodejs-upload-files).
 
 ***
 ## Node.js URL Module
