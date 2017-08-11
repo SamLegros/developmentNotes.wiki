@@ -131,3 +131,4 @@ Below, we have an example of a simple PHP file, with a PHP script that uses a bu
 Note: PHP statements end with a semicolon (;).
 
 ### Comments in PHP
+https://www.w3schools.com/php/php_syntax.asp
