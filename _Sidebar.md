@@ -2,8 +2,8 @@
 
 <li><a href="https://www.codecademy.com/SamLegros" target="_blank"><b>Codecademy</b></a></li>
 <ul><!-- Codecademy ul -->
-<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5BCodecademy%5D-PHP">PHP</a></li>
 <li><a href="https://github.com/SamLegros/developmentnotes/wiki/%5BCodecademy%5D-Learn-SQL">Learn SQL</a></li>
+<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5BCodecademy%5D-PHP">PHP</a></li>
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5BCodecademy%5D-SQL:-Analyzing-Business-Metrics">SQL: Analyzing Business Metrics</a></li>
 </ul><!-- End of Codecademy ul -->
 
@@ -39,6 +39,7 @@
 <ul><!-- w3schools ul -->
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-Node.js-Tutorial">Node.js Tutorial</a></li>
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-Node.js-MySQL">Node.js MySQL</a></li>
+<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Tutorial">PHP 5 Tutorial</a></li>
 </ul><!-- End of w3schools ul -->
 
 </ul><!-- End of Sites ul -->
