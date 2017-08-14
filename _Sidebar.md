@@ -40,6 +40,7 @@
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-Node.js-Tutorial">Node.js Tutorial</a></li>
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-Node.js-MySQL">Node.js MySQL</a></li>
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Tutorial">PHP 5 Tutorial</a></li>
+<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Forms">PHP 5 Forms</a></li>
 </ul><!-- End of w3schools ul -->
 
 </ul><!-- End of Sites ul -->
