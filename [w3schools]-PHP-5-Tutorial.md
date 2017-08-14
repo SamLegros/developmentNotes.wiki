@@ -1575,4 +1575,4 @@ When a user clicks on the link "Test $GET", the parameters "subject" and "web" a
 Tip: You will learn more about $_POST and $_GET in the PHP Forms chapter.
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Tutorial)
