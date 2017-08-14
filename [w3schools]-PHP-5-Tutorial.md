@@ -1468,8 +1468,10 @@ echo $_SERVER['SCRIPT_NAME'];
 ```
 
 The following table lists the most important elements that can go inside $_SERVER:
-- $_SERVER['PHP_SELF']	Returns the filename of the currently executing script
-- $_SERVER['GATEWAY_INTERFACE']	Returns the version of the Common Gateway Interface (CGI) the server is using
+- $_SERVER['PHP_SELF']
+Returns the filename of the currently executing script
+- $_SERVER['GATEWAY_INTERFACE']
+Returns the version of the Common Gateway Interface (CGI) the server is using
 - $_SERVER['SERVER_ADDR']	Returns the IP address of the host server
 - $_SERVER['SERVER_NAME']	Returns the name of the host server (such as www.w3schools.com)
 - $_SERVER['SERVER_SOFTWARE']	Returns the server identification string (such as Apache/2.2.24)
