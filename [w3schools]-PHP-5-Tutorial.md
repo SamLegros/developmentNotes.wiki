@@ -700,4 +700,99 @@ myTest();
 ```
 
 ***
-## 
+## PHP 5 Operators
+
+### PHP Operators
+
+Operators are used to perform operations on variables and values.
+
+PHP divides the operators in the following groups:
+- Arithmetic operators
+- Assignment operators
+- Comparison operators
+- Increment/Decrement operators
+- Logical operators
+- String operators
+- Array operators
+
+### PHP Arithmetic Operators
+
+The PHP arithmetic operators are used with numeric values to perform common arithmetical operations, such as addition, subtraction, multiplication, etc.
+
+- [+] Addition `$x + $y` Sum of $x and $y
+- [-] Subtraction `$x - $y` Difference of $x and $y
+- [*] Multiplication `$x * $y` Product of $x and $y
+- [/] Division `$x / $y` Quotient of $x and $y
+- [%] Modulus `$x % $y` Remainder of $x divided $y
+- [**] Exponentiation `$x ** $y` Result of raising $x to the $y'th power (introduced in PHP 5.6)
+
+### PHP Assignment Operators
+
+The PHP assignment operators are used with numeric values to write a value to a variable.
+
+The basic assignment operator in PHP is "=". It means that the left operant gets set to the value of the assignment expression on the right.
+
+- [x = y] is the same as `x = y` The left operand gets set to the value of the expression on the right
+- [x += y] is the same as `x = x + y` Addition
+- [x -= y] is the same as `x = x - y` Subtraction
+- [x *= y] is the same as `x = x * y` Multiplication
+- [x /= y] is the same as `x = x / y` Division
+- [x %= y] is the same as `x = x % y` Modulus
+
+### PHP Comparison Operators
+
+The PHP comparison operators are used to compare two values (number or string)
+
+- [==] equal `$x == $y` returns true if $x is equal to $y
+- [===] identical `$x === $y` returns true if $x is equal to $y, and they are of the same type
+- [!=] not equal `$x != $y` returns true if $x is not equal to $y
+- [<>] not equal `$x != $y` returns true if $x is not equal to $y
+- [!==] not identical `$x !== $y` returns true if $x is not equal to $y, or if they are not of the same type
+- [>] greater than `$x > $y` returns true if $x is greater than $y
+- [<] less than `$x < $y` returns true if $x is less than $y
+- [>=] greater than or equal to `$x > $y` returns true if $x is greater than or equal to $y
+- [<=] less than or equal to `$x > $y` returns true if $x is less than or equal to $y
+
+### PHP Increment / Decrement Operators
+
+The PHP increment operators are used to increment a variable's value.
+
+The PHP decrement operators are used to decrement a variable's value.
+
+- [++$x] pre-increment - increments $x by one, then returns $x
+- [$x++] post-increment - returns $x, then increments $x by one
+- [--$x] pre-decrement - decrements $x by one, then returns $x
+- [$x--] post-decrement - returns $x, then decrements $x by one
+
+### PHP Logical Operators
+
+The PHP Logical operators are used to combine conditional statements.
+
+- [and] And `$x and $y` True if both $x and $y are true
+- [or] Or `$x or $y` True if either $x and $y are true
+- [xor] Xor `$x xor $y` True if either $x and $y are true, but not both
+- [&&] And `$x && $y` True if both $x and $y are true
+- [||] Or `$x or $y` True if either $x and $y are true
+- [!] Or `!$x` True if $x is not true
+
+### PHP String Operators
+
+PHP has two operators that are specifically designed for strings.
+
+- [.] Concatenation `$txt1 . $txt2` Concatenation of $txt1 and $txt2
+- [.=] Concatenation assignment `$txt1 .= $txt2` Appends $txt2 to $txt1
+
+### PHP Array Operators
+
+The PHP array operators are used to compare arrays.
+
+- [+] Union `$x + $y` Union of $x and $y
+- [==] Equality `$x == $y` Returns true if $x and $y have the same key/value pairs
+- [===] Identity `$x === $y` Returns true if $x and $y have the same key/value pairs in the same order and of the same types
+- [!=] Inequality `$x != $y` Returns true if $x is not equal to $y
+- [<>] Inequality `$x <> $y` Returns true if $x is not equal to $y
+- [!==] Non-identity `$x !== $y` Returns true if $x is not identical to $y
+
+***
+## PHP 5 if...else...elseif Statements
+https://www.w3schools.com/php/php_if_else.asp
