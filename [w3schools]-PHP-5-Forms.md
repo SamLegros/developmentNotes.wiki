@@ -585,3 +585,6 @@ echo $gender;
 </body>
 </html>
 ```
+
+***
+## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Forms#php-5-form-handling)
