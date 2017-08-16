@@ -12,4 +12,6 @@ A multidimensional array is an array containing one or more arrays.
 
 PHP understands multidimensional arrays that are two, three, four, five, or more levels deep. However, arrays more than three levels deep are hard to manage for most people.
 
-https://www.w3schools.com/php/php_arrays_multi.asp
+The dimension of an array indicates the number of indices you need to select an element:
+- For a two-dimensional array you need two indices to select an element
+- For a three-dimensional array you need three indices to select an element
