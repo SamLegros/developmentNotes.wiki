@@ -633,4 +633,4 @@ You could also use a shorter syntax to achieve the same result: `$sql = "SELECT 
 Notice that the numbers are reversed when you use a comma.
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-MySQL-Database#php-mysql-database)
