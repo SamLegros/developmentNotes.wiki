@@ -1706,4 +1706,4 @@ In the code above there was no "catch" block. Instead, the top level exception h
 A simple rule: If you throw something, you have to catch it.
 
 ***
-## [Back to top]()
+## [Back to top](https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Advanced#php-5-multidimensional-arrays)
