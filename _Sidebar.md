@@ -42,7 +42,7 @@
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Tutorial">PHP 5 Tutorial</a></li>
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Forms">PHP 5 Forms</a></li>
 <li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Advanced">PHP 5 Advanced</a></li>
-<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-5-Advanced">PHP MySQL Database</a></li>
+<li><a href="https://github.com/SamLegros/developmentNotes/wiki/%5Bw3schools%5D-PHP-MySQL-Database">PHP MySQL Database</a></li>
 </ul><!-- End of w3schools ul -->
 
 </ul><!-- End of Sites ul -->
